@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-28T06:43:25+00:00",
+ "actualizado": "2026-11-28T15:42:53+00:00",
  "noticias": [
+  {
+   "fecha": "2026-11-28T15:42:53+00:00",
+   "titulo": "Agüimes: la exposición de Mima Morales en el Museo de Historia recorre 150 años de la familia Morales Suárez.",
+   "resumen": "La muestra está en el Museo de Historia de Agüimes (ya anunciada por el Ayuntamiento hasta el 2 de enero). Mima Morales reunió durante 20 años fotografías y más de 300 documentos de su familia, vinculada a la vida política y social del sureste",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/28/bolsa-basura-museo-aguimes-mima-136937581.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-1545-mima-morales-museo.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-28T06:43:25+00:00",
    "titulo": "Vecindario: Santa Lucía paraliza la demolición de una nave tras el derrumbe de una pared; 13 personas desalojadas.",
@@ -271,30 +279,6 @@
    "resumen": "Sala de Exposiciones del Museo de Historia de Agüimes, de martes a sábado de 9:00 a 17:00. «Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942», de Mima Morales Suárez",
    "enlace": "https://aguimes.es/una-exposicion-rescata-el-papel-de-la-familia-morales-suarez-en-la-historia-del-sureste/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1300-agueimes-retazos.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-21T09:42:43+00:00",
-   "titulo": "Vecindario: FESTEJE trae 8 espectáculos al Teatro Víctor Jara del 26 al 29 de noviembre.",
-   "resumen": "Teatro Víctor Jara (Vecindario): teatro, danza, circo y títeres para jóvenes espectadores. Abre el jueves 26 con «Bragas vintage XL» (Mi mamá me mima)",
-   "enlace": "https://www.santaluciagc.com/danza-teatro-titeres-y-circo-en-el-festival-de-las-artes-escenicas-para-jovenes-en-el-teatro-victor-jara/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-21-0941-vecindario-festeje.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-21T09:42:43+00:00",
-   "titulo": "Vecindario: domingo 22 de noviembre, jornada «Santa Lucía, Ciudad de la Infancia» en el Recinto Ferial.",
-   "resumen": "De 10:00 a 14:00, en el Recinto Ferial de Vecindario, para niños, niñas y familias. Juegos, talleres creativos y espacios de dinamización familiar",
-   "enlace": "https://www.santaluciagc.com/cuatrocientos-ninos-y-ninas-piden-en-vecindario-que-se-respeten-los-derechos-de-la-infancia-en-canarias-y-en-el-mundo/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-21-0941-vecindario-dia-infancia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-21T09:42:43+00:00",
-   "titulo": "Vecindario: miles de personas en el encendido navideño de la Avenida de Canarias (vie 20 nov).",
-   "resumen": "El programa de Navidad de Santa Lucía suma más de 50 actividades hasta Reyes. Espectáculo en la plaza de Los Algodoneros con encendido del alcalde, la concejala de Comercio y un niño",
-   "enlace": "https://www.santaluciagc.com/la-zona-comercial-de-vecindario-se-enciende-para-convertir-a-santa-lucia-en-el-hogar-de-la-navidad/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-21-0941-vecindario-encendido-cronica.png",
    "urgente": false
   }
  ]
