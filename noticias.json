@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-28T15:42:53+00:00",
+ "actualizado": "2026-11-28T18:42:58+00:00",
  "noticias": [
+  {
+   "fecha": "2026-11-28T18:42:58+00:00",
+   "titulo": "Agüimes: el 87,6 % de los jóvenes encuestados conoce casos de ansiedad o estrés, según el diagnóstico municipal.",
+   "resumen": "El III Plan Municipal de Juventud 2026-2030 deberá aprobarse en el Pleno. El 45,8 % pasa cuatro o más horas diarias frente a una pantalla y el 53,6 % conoce algún caso de violencia de género en su entorno",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/28/87-6-jovenes-encuestados-aguimes-136940041.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-1900-juventud-diagnostico.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-28T15:42:53+00:00",
    "titulo": "Agüimes: la exposición de Mima Morales en el Museo de Historia recorre 150 años de la familia Morales Suárez.",
