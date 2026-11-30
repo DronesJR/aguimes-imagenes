@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-11-30T15:43:03+00:00",
+ "actualizado": "2026-11-30T18:42:58+00:00",
  "noticias": [
+  {
+   "fecha": "2026-11-30T18:42:58+00:00",
+   "titulo": "Agüimes: pleno ordinario hoy lunes 30 de noviembre a las 20:00, con retransmisión en directo.",
+   "resumen": "👉 Puede seguirse en aguimes.es, en las redes del Ayuntamiento y en Radio Agüimes (104.5 FM). Moción de CC para un plan municipal de prevención de caídas y accidentes domésticos de personas mayores",
+   "enlace": "https://aguimes.es/directo-pleno-noviembre-2026/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1900-pleno-aguimes.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-11-30T18:42:58+00:00",
+   "titulo": "Santa Lucía: 28 jóvenes con discapacidad prueban diez deportes paralímpicos en el Complejo Los Llanos.",
+   "resumen": "👉 Jornada del Comité Paralímpico Español celebrada este fin de semana en Santa Lucía de Tirajana. Participaron 28 niños y jóvenes de 7 a 39 años (23 de Canarias) con discapacidad física, intelectual, visual o parálisis cerebral",
+   "enlace": "https://www.santaluciagc.com/una-treintena-de-deportistas-participaron-en-el-draft-paralimpico-de-gran-canaria-en-el-complejo-de-los-llanos/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1900-draft-paralimpico-santa-lucia.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-30T15:43:03+00:00",
    "titulo": "El Carrizal: la Biblioteca Agustín Ramírez Alemán rinde homenaje a Salvador Sánchez 'Borito' con una exposición bibliográfica.",
@@ -271,22 +287,6 @@
    "resumen": "Zona peatonal de la avenida de Canarias, de 10:00 a 22:00 horas. Décima edición, organizada por ASCOIVE con el Ayuntamiento de Santa Lucía y el Cabildo",
    "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/23/vecindario-reune-40-empresas-feria-136768066.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-2200-vecindario-feria-eventos.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T18:42:51+00:00",
-   "titulo": "Agüimes: última campaña de donación de sangre del año, del lunes 23 al viernes 27 de noviembre.",
-   "resumen": "Unidad móvil junto al Ayuntamiento (hoy y mañana), Cruce de Arinaga (hasta el jueves) y Playa de Arinaga (viernes). Av. Joaquín Artiles, junto al Ayuntamiento: hoy y mañana, 9:30-13:30 y 16:15-20:30",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-scs-promociona-esta-semana-la-donacion-de-sangre-en-aguimes/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1900-sangre-aguimes.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T18:42:51+00:00",
-   "titulo": "Agüimes y Playa de Arinaga: la línea 22 suma cuatro expediciones nocturnas diarias desde el lunes 23 de noviembre.",
-   "resumen": "Todos los días, también sábados, domingos y festivos. Agüimes → Playa de Arinaga: 23:30 y 00:30",
-   "enlace": "https://politican.es/nota/18077/el-cabildo-de-gran-canaria-amplia-las-conexiones-nocturnas-entre-aguimes-y-playa-de-arinaga-y-mejora-el-servicio-de-transporte-publico-en-sardina-del-sur/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1900-linea22-nocturna.png",
    "urgente": false
   }
  ]
