@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-28T18:42:58+00:00",
+ "actualizado": "2026-11-30T06:43:02+00:00",
  "noticias": [
+  {
+   "fecha": "2026-11-30T06:43:02+00:00",
+   "titulo": "Ingenio: hoy lunes 30 de noviembre, cronoescalada ciclista al Pico de las Nieves con salida a las 10:00.",
+   "resumen": "Si conduces por la zona, ten presente la prueba ciclista de la Gran Canaria Bike Week. Modalidad Ingenio: salida a las 10:00 desde Ingenio, en dirección a Cazadores",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/30/ingenio-recibe-cronoescalada-pico-nieves-bc-136989525.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-0700-cronoescalada-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-28T18:42:58+00:00",
    "titulo": "Agüimes: el 87,6 % de los jóvenes encuestados conoce casos de ansiedad o estrés, según el diagnóstico municipal.",
