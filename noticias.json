@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-11-30T06:43:02+00:00",
+ "actualizado": "2026-11-30T15:43:03+00:00",
  "noticias": [
+  {
+   "fecha": "2026-11-30T15:43:03+00:00",
+   "titulo": "El Carrizal: la Biblioteca Agustín Ramírez Alemán rinde homenaje a Salvador Sánchez 'Borito' con una exposición bibliográfica.",
+   "resumen": "👉 La muestra recoge la obra del luchador y escritor, recientemente fallecido. Luchador de lucha canaria y autor de más de 20 publicaciones entre libros y tratados",
+   "enlace": "https://ingenio.es/sencillo-pero-sentido-homenaje-a-salvador-sanchez-borito-en-la-biblioteca-agustin-ramirez-aleman/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-borito-biblioteca-carrizal.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-11-30T15:43:03+00:00",
+   "titulo": "Ingenio: la Operación Adelante Canarias de CONVIVE Fundación Cepaim visitó la Villa los días 26 y 27 de noviembre.",
+   "resumen": "👉 Buscan vías de colaboración con el municipio a favor de la inclusión, la igualdad y la convivencia intercultural. Recibidos por la alcaldesa, Vanesa Martín, y la concejala Almudena Hernández",
+   "enlace": "https://ingenio.es/operacion-adelante-canarias-de-convive-fundacion-cepaim-visita-la-villa-de-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-cepaim-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-11-30T15:43:03+00:00",
+   "titulo": "Ingenio: la Coral Femenina Chelys Odalys celebró sus 25 años con un concierto el sábado 28 de noviembre.",
+   "resumen": "👉 Antiguas integrantes y sus cinco directores y directoras anteriores se sumaron a la fiesta. Concierto en el Centro Cultural Federico García Lorca con familiares, amistades y exintegrantes",
+   "enlace": "https://ingenio.es/la-coral-femenina-chelys-odalys-celebra-25-anos-de-musica-amistad-y-emociones/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-chelys-odalys-25.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-30T06:43:02+00:00",
    "titulo": "Ingenio: hoy lunes 30 de noviembre, cronoescalada ciclista al Pico de las Nieves con salida a las 10:00.",
@@ -263,38 +287,6 @@
    "resumen": "Todos los días, también sábados, domingos y festivos. Agüimes → Playa de Arinaga: 23:30 y 00:30",
    "enlace": "https://politican.es/nota/18077/el-cabildo-de-gran-canaria-amplia-las-conexiones-nocturnas-entre-aguimes-y-playa-de-arinaga-y-mejora-el-servicio-de-transporte-publico-en-sardina-del-sur/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1900-linea22-nocturna.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T15:42:58+00:00",
-   "titulo": "Agüimes: entregadas las acreditaciones del curso de COAG para mejorar el empleo en el mundo rural.",
-   "resumen": "El programa «Todo al Verde» combina orientación, formación e intermediación laboral. Entrega en el Salón de Plenos, con el alcalde Óscar Hernández y la concejala Cati Suárez",
-   "enlace": "https://aguimes.es/la-coag-forma-a-personas-del-municipio-para-mejorar-su-insercion-laboral-en-el-mundo-rural/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1600-coag-formacion-rural.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T15:42:58+00:00",
-   "titulo": "Ingenio: celebración multitudinaria del encendido navideño en la plaza de la Candelaria (sáb 21 nov).",
-   "resumen": "La decoración se puede recorrer a pie por la plaza de la Candelaria y los parques Francisco Tarajano y Néstor Álamo. Encendió la Navidad Alexandra, de siete años, junto a la alcaldesa Vanesa Martín",
-   "enlace": "https://ingenio.es/ingenio-enciende-la-navidad-con-una-celebracion-multitudinaria-y-una-gran-apuesta-por-la-ilusion-y-la-identidad-local/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1600-ingenio-enciende-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T15:42:58+00:00",
-   "titulo": "Ingenio: excursiones familiares a Santa Catalina (sáb 5 dic) y Maspalomas (sáb 26 dic), con inscripción.",
-   "resumen": "Plazas limitadas: inscripción con el QR del cartel o por WhatsApp en el 648 82 60 72. Ambas salidas, de 17:00 a 22:00, con transporte organizado con el Cabildo",
-   "enlace": "https://ingenio.es/la-campana-de-navidad-invita-a-la-ciudadania-a-disfrutar-de-dos-excursiones-familiares-a-las-palmas-de-gran-canaria-y-maspalomas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1600-ingenio-excursiones-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T12:41:51+00:00",
-   "titulo": "Agüimes: exposición sobre la historia de Ingenio y Agüimes (1791-1942), hasta el 2 de enero.",
-   "resumen": "Sala de Exposiciones del Museo de Historia de Agüimes, de martes a sábado de 9:00 a 17:00. «Retazos y curiosidades de la historia del sureste. Ingenio-Agüimes 1791-1942», de Mima Morales Suárez",
-   "enlace": "https://aguimes.es/una-exposicion-rescata-el-papel-de-la-familia-morales-suarez-en-la-historia-del-sureste/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-1300-agueimes-retazos.png",
    "urgente": false
   }
  ]
