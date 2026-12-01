@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-30T18:42:58+00:00",
+ "actualizado": "2026-12-01T12:42:27+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-01T12:42:27+00:00",
+   "titulo": "Agüimes: el Pleno del lunes 30 rechazó ampliar a 75 años las concesiones privadas de agua.",
+   "resumen": "• La moción de Roque Aguayro pide al Gobierno de Canarias suprimir la medida del proyecto de Presupuestos 2027 y tramitarla por vía legislativa específica; prolongaría hasta 2115 aprovechamientos que acaban en 2040",
+   "enlace": "https://aguimes.es/el-pleno-rechaza-la-ampliacion-a-75-anos-de-las-concesiones-privadas-para-el-uso-del-agua/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1240-pleno-aguas-75-anos.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-11-30T18:42:58+00:00",
    "titulo": "Agüimes: pleno ordinario hoy lunes 30 de noviembre a las 20:00, con retransmisión en directo.",
@@ -247,46 +255,6 @@
    "resumen": "Solicitud en el Registro General (C/ Joaquín Artiles, 1) en 15 días hábiles desde el BOP del lunes 23 de noviembre. Ayudas de 250 a 600 € según puntuación; ficha federativa en vigor en modalidad olímpica o deporte autóctono canario",
    "enlace": "https://aguimes.es/abierto-el-plazo-para-optar-a-9-000-euros-en-becas-para-deportistas-del-municipio/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-24-1600-becas-deportistas.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-24T12:42:11+00:00",
-   "titulo": "Ingenio: la Coral Femenina Chelys Odalys celebra sus 25 años con un concierto el sábado 28 de noviembre.",
-   "resumen": "Sábado 28 a las 20:00, Centro Cultural Federico García Lorca. Entrada libre y gratuita hasta completar aforo. Concierto especial por el 25 aniversario de la coral",
-   "enlace": "https://ingenio.es/la-coral-femenina-chelys-odalys-celebra-sus-25-anos-de-trayectoria-con-un-concierto-especial-en-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-24-1300-coral-chelys.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-24T12:42:11+00:00",
-   "titulo": "Ingenio: la iglesia de La Candelaria ya luce su belén, con elementos de la identidad del municipio.",
-   "resumen": "Se puede visitar en la Iglesia de Nuestra Señora de la Candelaria, en la Villa de Ingenio. Escenas bíblicas, figuras de detalle, agua que corre, molinos y luces",
-   "enlace": "https://ingenio.es/la-candelaria-luce-un-belen-que-recorre-la-historia-del-nacimiento-de-jesus-incorporando-la-identidad-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-24-1300-belen-candelaria.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-24T12:42:11+00:00",
-   "titulo": "Ingenio: «Ancestros; ritos y costumbres» recorrió el viernes 20 los rituales funerarios tradicionales de Canarias.",
-   "resumen": "• Espectáculo histórico-etnográfico en el Centro Cultural Federico García Lorca Espectáculo histórico-etnográfico en el Centro Cultural Federico García Lorca",
-   "enlace": "https://ingenio.es/ancestros-ritos-y-costumbres-un-viaje-a-nuestras-raices-y-a-la-memoria-de-canarias/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-24-1300-ancestros-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-24T06:42:27+00:00",
-   "titulo": "Arinaga: autorizada la nueva subestación eléctrica de E-Distribución, con 5,05 millones de inversión.",
-   "resumen": "Resolución publicada el lunes 23 de noviembre en el BOE; plazo para pedir la puesta en servicio: 18 meses. Subestación de 66/20 kV y cuatro líneas subterráneas de media tensión (más de 6 km)",
-   "enlace": "https://www.canarias7.es/canarias/gran-canaria/autorizada-nueva-subestacion-arinaga-ocupacion-terrenos-20261124070000-nt.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-24-0700-subestacion-arinaga.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-23T21:41:35+00:00",
-   "titulo": "Vecindario: feria de eventos y celebraciones con más de 40 empresas, viernes 27 y sábado 28 de noviembre.",
-   "resumen": "Zona peatonal de la avenida de Canarias, de 10:00 a 22:00 horas. Décima edición, organizada por ASCOIVE con el Ayuntamiento de Santa Lucía y el Cabildo",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/23/vecindario-reune-40-empresas-feria-136768066.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-23-2200-vecindario-feria-eventos.png",
    "urgente": false
   }
  ]
