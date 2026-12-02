@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-02T06:43:27+00:00",
+ "actualizado": "2026-12-02T12:42:51+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-02T12:42:51+00:00",
+   "titulo": "Ingenio: Carmelo Sánchez Cabrera será el pregonero de las Fiestas de La Candelaria y San Blas 2027.",
+   "resumen": "El pregón inaugural será el 15 de enero de 2027. El Pleno aprobó su designación por unanimidad el martes 1 de diciembre",
+   "enlace": "https://ingenio.es/carmelo-sanchez-cabrera-pregonero-de-las-fiestas-de-la-candelaria-y-san-blas-2027/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-1300-pregonero-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-02T06:43:27+00:00",
    "titulo": "Santa Lucía: 11 vecinos de familias sin recursos empiezan a trabajar seis meses en «Santa Lucía Gestiona».",
