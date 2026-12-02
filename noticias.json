@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-02T12:42:51+00:00",
+ "actualizado": "2026-12-02T15:42:24+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-02T15:42:24+00:00",
+   "titulo": "Agüimes compra un solar de 3.400 m² en Las Crucitas (casco) para vivienda pública.",
+   "resumen": "• La compraventa se firmó el martes 1 de diciembre con la familia Rodríguez Romero, propietaria del terreno La compraventa se firmó el martes 1 de diciembre con la familia Rodríguez Romero, propietaria del terreno",
+   "enlace": "https://aguimes.es/el-ayuntamiento-compra-una-parcela-de-mas-de-3-000-m2-en-el-casco-para-vivienda-publica/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-1600-crucitas-vivienda.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-02T15:42:24+00:00",
+   "titulo": "El alcalde de Agüimes defiende en la I Cumbre Municipalista una mejor financiación para los ayuntamientos.",
+   "resumen": "• Óscar Hernández, vicepresidente de la Fecam, intervino este miércoles 2 de diciembre Óscar Hernández, vicepresidente de la Fecam, intervino este miércoles 2 de diciembre",
+   "enlace": "https://aguimes.es/oscar-hernandez-defiende-una-mejor-financiacion-local-en-la-i-cumbre-municipalista/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-1600-cumbre-municipalista.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-02T12:42:51+00:00",
    "titulo": "Ingenio: Carmelo Sánchez Cabrera será el pregonero de las Fiestas de La Candelaria y San Blas 2027.",
@@ -271,22 +287,6 @@
    "resumen": "• Novelas, biografías, cómics y DVD sobre violencia contra las mujeres e igualdad Novelas, biografías, cómics y DVD sobre violencia contra las mujeres e igualdad",
    "enlace": "https://ingenio.es/la-biblioteca-agustin-ramirez-aleman-se-une-al-25-n-con-la-exposicion-tinta-violeta-voces-libres/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-25-1600-tinta-violeta-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-25T12:43:08+00:00",
-   "titulo": "Agüimes: 12 alumnos del Aula Enclave del IES Cruce de Arinaga visitaron el Ayuntamiento este miércoles 25.",
-   "resumen": "• Conocieron el Salón de Plenos, Alcaldía, la Policía Local y la Oficina de Atención al Ciudadano Conocieron el Salón de Plenos, Alcaldía, la Policía Local y la Oficina de Atención al Ciudadano",
-   "enlace": "https://aguimes.es/el-alumnado-del-aula-enclave-visita-las-instalaciones-del-ayuntamiento-de-aguimes/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-25-1300-aula-enclave.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-25T12:43:08+00:00",
-   "titulo": "Vecindario: cientos de escolares leyeron un manifiesto contra la violencia de género el martes 24 de noviembre.",
-   "resumen": "• Dos marchas, desde el Cruce de Sardina y el Doctoral, confluyeron en la plaza de Los Algodoneros Dos marchas, desde el Cruce de Sardina y el Doctoral, confluyeron en la plaza de Los Algodoneros",
-   "enlace": "https://www.santaluciagc.com/cientos-de-escolares-recorren-las-calles-de-vecindario-para-gritar-contra-la-violencia-machista/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-25-1300-escolares-vecindario.png",
    "urgente": false
   }
  ]
