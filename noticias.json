@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-03T12:42:27+00:00",
+ "actualizado": "2026-12-03T12:43:26+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-03T12:43:26+00:00",
+   "titulo": "Agüimes: el Teatro Auditorio acogió hoy, jueves 3 de diciembre, una jornada sobre fibromialgia.",
+   "resumen": "• ‘Aspectos biopsicosociales en la Fibromialgia’, organizada por el Ayuntamiento para profesionales sociosanitarios ‘Aspectos biopsicosociales en la Fibromialgia’, organizada por el Ayuntamiento para profesionales sociosanitarios",
+   "enlace": "https://aguimes.es/aguimes-acoge-una-jornada-para-sensibilizar-sobre-las-consecuencias-de-la-fibromialgia/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1300-fibromialgia-jornada.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-03T12:42:27+00:00",
    "titulo": "Gran Canaria: prealerta por calima desde las 12:00 de mañana, viernes 4 de diciembre.",
@@ -255,14 +263,6 @@
    "resumen": "Los viajes los organizó Turismo de Gran Canaria con las Oficinas Españolas de Turismo y Promotur. Recorrido por el casco antiguo, la Panadería Amaro (pan de puño) y Guayadeque",
    "enlace": "https://ingenio.es/ingenio-refuerza-su-proyeccion-turistica-internacional-con-la-visita-de-periodistas-y-profesionales-del-sector/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1545-ingenio-turismo-press-trips.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-26T12:42:31+00:00",
-   "titulo": "Agüimes: el patinador Tristán Robaina, de 16 años, logra el bronce en la Copa de Europa de Patinaje Artístico.",
-   "resumen": "• Categoría Juvenil Masculino de Solo Danza, en Alemania; representó a España Categoría Juvenil Masculino de Solo Danza, en Alemania; representó a España",
-   "enlace": "https://aguimes.es/el-ayuntamiento-reconoce-el-exito-europeo-del-joven-patinador-aguimense-tristan-robaina/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1245-patinador-tristan-robaina.png",
    "urgente": false
   }
  ]
