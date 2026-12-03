@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-03T15:42:55+00:00",
+ "actualizado": "2026-12-03T18:42:44+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-03T18:42:44+00:00",
+   "titulo": "El Carrizal: el 64º Festival Internacional de Gimnasia Blume volvió el miércoles 2 de diciembre al Chano Melián.",
+   "resumen": "Tras dos años de ausencia por las obras del pabellón, el festival recupera su sesión en Ingenio. Exhibiciones de grupos de Dinamarca, Eslovenia y Lituania, junto a clubes y escuelas de Gran Canaria",
+   "enlace": "https://ingenio.es/el-festival-internacional-de-gimnasia-blume-reune-en-el-carrizal-talento-deportivo-local-e-internacional/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1900-gimnasia-blume.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-03T15:42:55+00:00",
    "titulo": "Clubes deportivos de Agüimes: abierto el plazo de las ayudas municipales (123.000 €), 10 días hábiles.",
@@ -255,46 +263,6 @@
    "resumen": "Aprobación inicial por unanimidad en el pleno del jueves 26 de noviembre. Prohíbe circular por aceras y zonas peatonales y exige casco",
    "enlace": "https://www.santaluciagc.com/el-pleno-aprueba-la-ordenanza-que-prohibe-la-circulacion-de-patinetas-por-aceras-y-zonas-peatonales/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1000-ordenanza-patinetas.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-26T18:41:59+00:00",
-   "titulo": "Agüimes presenta el III Plan Municipal de Juventud 2026-2030, con siete ejes y 15 programas.",
-   "resumen": "El documento será llevado al Pleno municipal para su aprobación. Parte de un diagnóstico con 488 encuestas (muestra analítica de 179 jóvenes de 12 a 35 años); la juventud es el 22 % de la población",
-   "enlace": "https://aguimes.es/aguimes-presenta-su-iii-plan-de-juventud-con-siete-ejes-de-intervencion-y-15-programas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1900-plan-juventud-aguimes.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-26T15:43:15+00:00",
-   "titulo": "Gran Canaria: el Gobierno finaliza la prealerta por desprendimientos desde las 15:00 de hoy, jueves 26.",
-   "resumen": "Las afecciones que quedan en carreteras seguirán en seguimiento de las administraciones: precaución al circular. La DG de Emergencias da por terminada la prealerta del PLATECA en El Hierro, La Palma, La Gomera, Tenerife y Gran Canaria",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finalizada-la-prealerta-por-desprendimientos-en-islas-occidentales-y-gran-canaria/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1545-fin-prealerta-desprendimientos.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-11-26T15:43:15+00:00",
-   "titulo": "Cruce de Arinaga: la oficina móvil del DNI vuelve a la plaza Primero de Mayo el martes 1 de diciembre.",
-   "resumen": "Pide cita previa en la web del Ayuntamiento de Agüimes; atención de 9:00 a 12:30. Servicio de la Policía Nacional para expedir y renovar el DNI; tasa de 12 € en efectivo (exentas las familias numerosas)",
-   "enlace": "https://aguimes.es/la-oficina-movil-de-expedicion-y-renovacion-del-dni-vuelve-al-cruce-de-arinaga-el-1-de-diciembre/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1545-dni-movil-cruce-arinaga.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-26T15:43:15+00:00",
-   "titulo": "El Carrizal: el IES Carrizal acoge el jueves 3 de diciembre una jornada de donación de sangre abierta a todos.",
-   "resumen": "Horario de 9:15 a 13:30; inscríbete con el formulario del centro y lleva el documento de identidad. Pueden donar personas de 18 a 65 años (hasta 60 en la primera donación) que pesen más de 50 kg y estén en buen estado de salud",
-   "enlace": "https://ingenio.es/campana-de-hemodonacion-curso-2026-27-del-ies-carrizal/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1545-hemodonacion-ies-carrizal.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-26T15:43:15+00:00",
-   "titulo": "Ingenio: periodistas y profesionales de Corea del Sur, EE. UU. y Canadá visitaron la Villa en septiembre y octubre.",
-   "resumen": "Los viajes los organizó Turismo de Gran Canaria con las Oficinas Españolas de Turismo y Promotur. Recorrido por el casco antiguo, la Panadería Amaro (pan de puño) y Guayadeque",
-   "enlace": "https://ingenio.es/ingenio-refuerza-su-proyeccion-turistica-internacional-con-la-visita-de-periodistas-y-profesionales-del-sector/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-26-1545-ingenio-turismo-press-trips.png",
    "urgente": false
   }
  ]
