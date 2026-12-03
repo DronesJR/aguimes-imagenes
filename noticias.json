@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-03T12:43:26+00:00",
+ "actualizado": "2026-12-03T15:42:55+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-03T15:42:55+00:00",
+   "titulo": "Clubes deportivos de Agüimes: abierto el plazo de las ayudas municipales (123.000 €), 10 días hábiles.",
+   "resumen": "Solicitud con certificado federativo de licencias por género y declaración responsable. El BOP publicó la convocatoria el miércoles 2 de diciembre; el plazo es de diez días hábiles desde el día siguiente",
+   "enlace": "https://aguimes.es/el-ayuntamiento-destina-123-000-euros-en-subvenciones-para-entidades-deportivas/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-subvencion-deportiva.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-03T15:42:55+00:00",
+   "titulo": "Polígono Residencial de Arinaga: fiestas de La Inmaculada y Santa Marta hasta el martes 8 de diciembre.",
+   "resumen": "Programa en la plaza del barrio, este fin de semana y hasta el martes. Vie 4: 21:00 Escala en Hifi de mayores; 22:00 gala del Ballet Sensación",
+   "enlace": "https://aguimes.es/las-fiestas-de-la-inmaculada-y-santa-marta-en-el-poligono-residencial-afrontan-su-recta-final/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-fiestas-poligono.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-03T15:42:55+00:00",
+   "titulo": "Ingenio: el Pleno del 1 dic reformula el FDCAN; la Escuela de Música Manolito Sánchez, en 2027.",
+   "resumen": "• Se da de baja el Centro Cívico de Carrizal (suspendido): 1.344.259,18 € en 2026 y otros tantos en 2027, imposibles de justificar a tiempo Se da de baja el Centro Cívico de Carrizal (suspendido): 1.344.259,18 € en 2026 y otros tantos en 2027, imposibles de justificar a tiempo",
+   "enlace": "https://ingenio.es/ingenio-reordena-las-inversiones-del-fdcan-para-garantizar-el-aprovechamiento-de-los-fondos-asignados/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-ingenio-fdcan.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-03T15:42:55+00:00",
+   "titulo": "Las Majoreras (Ingenio): abre Automoción Las Majoreras, compraventa de autocaravanas y vehículos.",
+   "resumen": "Calle Empaquetadora, de lunes a viernes; con cita previa fuera de horario. Inaugurado el miércoles 2 de diciembre por Jacinto Vera Ojeda y su familia, con diez años de experiencia en el sector",
+   "enlace": "https://ingenio.es/abre-sus-puertas-automocion-las-majoreras-un-nuevo-espacio-dedicado-a-la-compraventa-de-autocaravanas-y-vehiculos/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-majoreras-automocion.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-03T12:43:26+00:00",
    "titulo": "Agüimes: el Teatro Auditorio acogió hoy, jueves 3 de diciembre, una jornada sobre fibromialgia.",
