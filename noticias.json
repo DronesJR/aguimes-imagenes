@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-04T15:42:13+00:00",
+ "actualizado": "2026-12-04T21:42:45+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-04T21:42:45+00:00",
+   "titulo": "Santa Lucía de Tirajana: 114 escolares celebran el viernes 4 de diciembre un encuentro por un mundo sin barreras.",
+   "resumen": "Con motivo del Día Internacional de las Personas con Discapacidad. Campo Municipal de Fútbol Las Palmitas Adolfo Gopar Bolaños, viernes 4 de diciembre",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/04/centenar-escolares-reivindican-mundo-barreras-137200066.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-2200-santalucia-aulas-enclave.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-04T15:42:13+00:00",
    "titulo": "Ingenio: terminada la repavimentación en La Longuera y El Burrero; en marcha dos proyectos más.",
@@ -263,30 +271,6 @@
    "resumen": "Actividades gratuitas para la juventud del municipio, en el Recinto Ferial. 17:00 baile urbano «El Don del Movimiento»; 19:00 improvisación rap «El don de la palabra»; 21:30 concurso de talento joven «Tu Night»",
    "enlace": "https://www.santaluciagc.com/deporte-musica-talleres-aventuras-comida-y-videojuegos-este-sabado-en-el-puntojfest-en-el-recinto-ferial/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-2200-puntojfest-vecindario.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-27T15:43:18+00:00",
-   "titulo": "Ingenio: almuerzo de Navidad para mayores de 60 el viernes 11 de diciembre, con música de Yaracuy.",
-   "resumen": "Inscripción previa en el Centro de Mayores de Ingenio, hasta completar plazas. Finca La Granja de Ingenio, de 13:00 a 18:00 h",
-   "enlace": "https://ingenio.es/ingenio-celebra-la-navidad-con-sus-mayores/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1600-ingenio-almuerzo-navidad-mayores.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-27T15:43:18+00:00",
-   "titulo": "Ingenio: taller de lectura «Amigos Lectores» para mayores de 60, del 16 de diciembre al 27 de enero.",
-   "resumen": "Inscripción en el Centro de Mayores o en el 928 782 375. Miércoles 16 de diciembre de 2026 a 27 de enero de 2027, de 09:30 a 11:30 h",
-   "enlace": "https://ingenio.es/amigos-lectores-invita-a-compartir-historias-y-reflexiones-en-el-centro-de-mayores-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1600-ingenio-amigos-lectores.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-27T15:43:18+00:00",
-   "titulo": "El Carrizal: el alumnado del IES Carrizal alza su voz contra la violencia machista en el 25N.",
-   "resumen": "• Acto con música, danza, teatro y lectura de un manifiesto (miércoles 25) Acto con música, danza, teatro y lectura de un manifiesto (miércoles 25)",
-   "enlace": "https://ingenio.es/el-alumnado-del-ies-carrizal-alza-su-voz-contra-la-violencia-machista-a-traves-del-arte-y-la-educacion/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1600-ingenio-25n-ies-carrizal.png",
    "urgente": false
   }
  ]
