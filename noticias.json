@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-03T18:42:44+00:00",
+ "actualizado": "2026-12-04T12:42:41+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-04T12:42:41+00:00",
+   "titulo": "Agüimes: ‘Agüimes en cinco cuerdas’ reúne a tres timplistas el sábado 12 de diciembre a las 19:30.",
+   "resumen": "Entradas a 10 € en tureservaonline.es. Teatro Auditorio Agüimes, sábado 12 de diciembre, 19:30",
+   "enlace": "https://aguimes.es/german-lopez-benito-cabrera-y-el-colorao-ofrecen-una-oda-al-timple-en-el-teatro-auditorio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1300-timple-cinco-cuerdas.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-04T12:42:41+00:00",
+   "titulo": "Agüimes: el viernes 11 de diciembre, jornada sobre linajes canarios y homenaje a Catalina Fernández Guadarteme.",
+   "resumen": "17:30 ofrenda floral (plaza de San Antón); 18:00 conferencias en el Salón de Plenos. Programa ‘El espacio heredado y el mestizaje canario’, organizado por el Cabildo de Gran Canaria",
+   "enlace": "https://aguimes.es/una-jornada-sobre-los-linajes-canarios-rinde-homenaje-a-catalina-fernandez-guadarteme/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1300-linajes-catalina.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-03T18:42:44+00:00",
    "titulo": "El Carrizal: el 64º Festival Internacional de Gimnasia Blume volvió el miércoles 2 de diciembre al Chano Melián.",
@@ -255,14 +271,6 @@
    "resumen": "• Acto con música, danza, teatro y lectura de un manifiesto (miércoles 25) Acto con música, danza, teatro y lectura de un manifiesto (miércoles 25)",
    "enlace": "https://ingenio.es/el-alumnado-del-ies-carrizal-alza-su-voz-contra-la-violencia-machista-a-traves-del-arte-y-la-educacion/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1600-ingenio-25n-ies-carrizal.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-27T09:42:32+00:00",
-   "titulo": "Santa Lucía: aprobada la ordenanza que veta patinetas en aceras y zonas peatonales; mínimo 15 años y casco.",
-   "resumen": "Aprobación inicial por unanimidad en el pleno del jueves 26 de noviembre. Prohíbe circular por aceras y zonas peatonales y exige casco",
-   "enlace": "https://www.santaluciagc.com/el-pleno-aprueba-la-ordenanza-que-prohibe-la-circulacion-de-patinetas-por-aceras-y-zonas-peatonales/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-1000-ordenanza-patinetas.png",
    "urgente": false
   }
  ]
