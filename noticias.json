@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-04T21:42:45+00:00",
+ "actualizado": "2026-12-05T12:42:30+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-05T12:42:30+00:00",
+   "titulo": "Santa Lucía: 17 premios y 3 menciones en la gala «Siente el Movimiento» del jueves 3 de diciembre.",
+   "resumen": "Reconocimiento a deportistas, clubes, empresas y centros educativos del municipio. Teatro Víctor Jara, jueves 3 de diciembre; presentó la actriz Yanely Hernández",
+   "enlace": "https://www.santaluciagc.com/el-ayuntamiento-reconoce-a-deportistas-clubs-empresas-y-entidades-con-los-premios-siente-el-movimiento/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-05-1240-santalucia-siente-el-movimiento.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-04T21:42:45+00:00",
    "titulo": "Santa Lucía de Tirajana: 114 escolares celebran el viernes 4 de diciembre un encuentro por un mundo sin barreras.",
@@ -255,22 +263,6 @@
    "resumen": "La muestra está en el Museo de Historia de Agüimes (ya anunciada por el Ayuntamiento hasta el 2 de enero). Mima Morales reunió durante 20 años fotografías y más de 300 documentos de su familia, vinculada a la vida política y social del sureste",
    "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/28/bolsa-basura-museo-aguimes-mima-136937581.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-1545-mima-morales-museo.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-28T06:43:25+00:00",
-   "titulo": "Vecindario: Santa Lucía paraliza la demolición de una nave tras el derrumbe de una pared; 13 personas desalojadas.",
-   "resumen": "Las familias no podrán volver a sus casas, al menos, hasta la próxima semana. El derrumbe, el jueves 26 por la tarde en la calle Maestro Valle, afectó a viviendas colindantes y dejó un hombre herido grave, rescatado por los bomberos",
-   "enlace": "https://www.canarias7.es/canarias/gran-canaria/santa-lucia-congela-obra-derrumbo-casas-colindantes-20261127172811-nt.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-0650-derrumbe-vecindario.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-27T21:43:14+00:00",
-   "titulo": "Vecindario: el PuntoJFest «Te falta Kalle» llena el Recinto Ferial el sábado 28 de noviembre desde las 17:00.",
-   "resumen": "Actividades gratuitas para la juventud del municipio, en el Recinto Ferial. 17:00 baile urbano «El Don del Movimiento»; 19:00 improvisación rap «El don de la palabra»; 21:30 concurso de talento joven «Tu Night»",
-   "enlace": "https://www.santaluciagc.com/deporte-musica-talleres-aventuras-comida-y-videojuegos-este-sabado-en-el-puntojfest-en-el-recinto-ferial/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-27-2200-puntojfest-vecindario.png",
    "urgente": false
   }
  ]
