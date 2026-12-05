@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-05T12:42:30+00:00",
+ "actualizado": "2026-12-05T21:42:08+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-05T21:42:08+00:00",
+   "titulo": "El Carrizal (Ingenio): el Nudo del Carrizal pasa a evaluación ambiental, con zona comercial y hasta 58 viviendas.",
+   "resumen": "Ahora se abrirán consultas a administraciones y entidades, y un periodo de información pública. Modificación menor del PGO en la unidad UA-1 (Nudo del Carrizal), promovida por Dinosol Supermercados SL; el Pleno de Ingenio aprobó su inicio el 25 de mayo de 2026",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/nueva-zona-comercial-carrizal-casas-sale-evaluacion-20261205071000-nt.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-05-2200-ingenio-nudo-carrizal.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-05T12:42:30+00:00",
    "titulo": "Santa Lucía: 17 premios y 3 menciones en la gala «Siente el Movimiento» del jueves 3 de diciembre.",
@@ -247,22 +255,6 @@
    "resumen": "Si conduces por la zona, ten presente la prueba ciclista de la Gran Canaria Bike Week. Modalidad Ingenio: salida a las 10:00 desde Ingenio, en dirección a Cazadores",
    "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/30/ingenio-recibe-cronoescalada-pico-nieves-bc-136989525.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-0700-cronoescalada-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-28T18:42:58+00:00",
-   "titulo": "Agüimes: el 87,6 % de los jóvenes encuestados conoce casos de ansiedad o estrés, según el diagnóstico municipal.",
-   "resumen": "El III Plan Municipal de Juventud 2026-2030 deberá aprobarse en el Pleno. El 45,8 % pasa cuatro o más horas diarias frente a una pantalla y el 53,6 % conoce algún caso de violencia de género en su entorno",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/28/87-6-jovenes-encuestados-aguimes-136940041.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-1900-juventud-diagnostico.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-28T15:42:53+00:00",
-   "titulo": "Agüimes: la exposición de Mima Morales en el Museo de Historia recorre 150 años de la familia Morales Suárez.",
-   "resumen": "La muestra está en el Museo de Historia de Agüimes (ya anunciada por el Ayuntamiento hasta el 2 de enero). Mima Morales reunió durante 20 años fotografías y más de 300 documentos de su familia, vinculada a la vida política y social del sureste",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/11/28/bolsa-basura-museo-aguimes-mima-136937581.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-28-1545-mima-morales-museo.png",
    "urgente": false
   }
  ]
