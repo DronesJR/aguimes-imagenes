@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-05T21:42:08+00:00",
+ "actualizado": "2026-12-06T09:42:12+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-06T09:42:12+00:00",
+   "titulo": "Arinaga: el puerto reserva 39.136 m² de su Zona Norte a investigación en biotecnología azul.",
+   "resumen": "El plan especial, ya en vigor, permite a la Autoridad Portuaria licitar concesiones a empresas. Usos previstos: parques tecnológicos, laboratorios de investigación marina y acuícola, centros de formación e incubadoras",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/06/puerto-arinaga-reserva-40-000-137180169.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-06-1000-arinaga-puerto-biotecnologia.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-05T21:42:08+00:00",
    "titulo": "El Carrizal (Ingenio): el Nudo del Carrizal pasa a evaluación ambiental, con zona comercial y hasta 58 viviendas.",
