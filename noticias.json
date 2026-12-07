@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-07T12:42:10+00:00",
+ "actualizado": "2026-12-07T15:41:29+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-07T15:41:29+00:00",
+   "titulo": "Cruce de Arinaga: final de la Liga Nacional de Graffiti del 11 al 13 de diciembre, con pintura en directo.",
+   "resumen": "El público puede ver la pintura en directo en el exterior de la Ciudad Deportiva: vie 11 y sáb 12 de 8:00 a 19:00; premios el dom 13 a las 12:00. Nueve artistas clasificados y artistas canarios invitados pintarán unos 75 metros lineales con el deporte como tema",
+   "enlace": "https://aguimes.es/aguimes-acoge-la-final-de-la-liga-nacional-de-graffiti-con-un-gran-mural-dedicado-al-deporte/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1545-graffiti-liga-nacional.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-07T12:42:10+00:00",
    "titulo": "Fin de la prealerta por calima en todas las islas desde las 12:30 de hoy, lunes 7 de diciembre.",
