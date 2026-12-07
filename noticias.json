@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-07T15:41:29+00:00",
+ "actualizado": "2026-12-07T18:42:30+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-07T18:42:30+00:00",
+   "titulo": "Ingenio: tres obras de teatro familiar gratis en la Plaza de La Candelaria (12, 19 y 27 de diciembre).",
+   "resumen": "Las funciones son a las 18:00 en la carpa de la plaza; desde las 17:00, talleres de pintacaras y muñecotes. Sáb 12: «Corazón Valiente»",
+   "enlace": "https://ingenio.es/el-ix-festival-de-teatro-familiar-villa-de-ingenio-llenara-de-fantasia-y-diversion-la-navidad-ingeniense-con-tres-espectaculos-gratuitos/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1845-teatro-familiar-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-07T15:41:29+00:00",
    "titulo": "Cruce de Arinaga: final de la Liga Nacional de Graffiti del 11 al 13 de diciembre, con pintura en directo.",
@@ -255,30 +263,6 @@
    "resumen": "👉 Jornada del Comité Paralímpico Español celebrada este fin de semana en Santa Lucía de Tirajana. Participaron 28 niños y jóvenes de 7 a 39 años (23 de Canarias) con discapacidad física, intelectual, visual o parálisis cerebral",
    "enlace": "https://www.santaluciagc.com/una-treintena-de-deportistas-participaron-en-el-draft-paralimpico-de-gran-canaria-en-el-complejo-de-los-llanos/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1900-draft-paralimpico-santa-lucia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-30T15:43:03+00:00",
-   "titulo": "El Carrizal: la Biblioteca Agustín Ramírez Alemán rinde homenaje a Salvador Sánchez 'Borito' con una exposición bibliográfica.",
-   "resumen": "👉 La muestra recoge la obra del luchador y escritor, recientemente fallecido. Luchador de lucha canaria y autor de más de 20 publicaciones entre libros y tratados",
-   "enlace": "https://ingenio.es/sencillo-pero-sentido-homenaje-a-salvador-sanchez-borito-en-la-biblioteca-agustin-ramirez-aleman/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-borito-biblioteca-carrizal.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-30T15:43:03+00:00",
-   "titulo": "Ingenio: la Operación Adelante Canarias de CONVIVE Fundación Cepaim visitó la Villa los días 26 y 27 de noviembre.",
-   "resumen": "👉 Buscan vías de colaboración con el municipio a favor de la inclusión, la igualdad y la convivencia intercultural. Recibidos por la alcaldesa, Vanesa Martín, y la concejala Almudena Hernández",
-   "enlace": "https://ingenio.es/operacion-adelante-canarias-de-convive-fundacion-cepaim-visita-la-villa-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-cepaim-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-30T15:43:03+00:00",
-   "titulo": "Ingenio: la Coral Femenina Chelys Odalys celebró sus 25 años con un concierto el sábado 28 de noviembre.",
-   "resumen": "👉 Antiguas integrantes y sus cinco directores y directoras anteriores se sumaron a la fiesta. Concierto en el Centro Cultural Federico García Lorca con familiares, amistades y exintegrantes",
-   "enlace": "https://ingenio.es/la-coral-femenina-chelys-odalys-celebra-25-anos-de-musica-amistad-y-emociones/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1600-chelys-odalys-25.png",
    "urgente": false
   }
  ]
