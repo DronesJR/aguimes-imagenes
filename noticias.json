@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-07T18:42:30+00:00",
+ "actualizado": "2026-12-08T06:42:48+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-08T06:42:48+00:00",
+   "titulo": "Santa Lucía: voluntarios retiran 118 kg de residuos de la costa de Pozo Izquierdo en el primer plogging.",
+   "resumen": "Actividad del Programa de Divulgación Medioambiental, con la Asociación Canaria de Educación Forestal Fénix. Se recogieron sobre todo toallitas, plásticos, botellas y colillas",
+   "enlace": "https://www.santaluciagc.com/mas-de-cien-kilos-de-residuos-recogidos-durante-la-primera-actividad-del-programa-de-divulgacion-medioambiental/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-0640-plogging-pozo-izquierdo.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-07T18:42:30+00:00",
    "titulo": "Ingenio: tres obras de teatro familiar gratis en la Plaza de La Candelaria (12, 19 y 27 de diciembre).",
@@ -247,22 +255,6 @@
    "resumen": "• La moción de Roque Aguayro pide al Gobierno de Canarias suprimir la medida del proyecto de Presupuestos 2027 y tramitarla por vía legislativa específica; prolongaría hasta 2115 aprovechamientos que acaban en 2040",
    "enlace": "https://aguimes.es/el-pleno-rechaza-la-ampliacion-a-75-anos-de-las-concesiones-privadas-para-el-uso-del-agua/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1240-pleno-aguas-75-anos.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-30T18:42:58+00:00",
-   "titulo": "Agüimes: pleno ordinario hoy lunes 30 de noviembre a las 20:00, con retransmisión en directo.",
-   "resumen": "👉 Puede seguirse en aguimes.es, en las redes del Ayuntamiento y en Radio Agüimes (104.5 FM). Moción de CC para un plan municipal de prevención de caídas y accidentes domésticos de personas mayores",
-   "enlace": "https://aguimes.es/directo-pleno-noviembre-2026/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1900-pleno-aguimes.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-11-30T18:42:58+00:00",
-   "titulo": "Santa Lucía: 28 jóvenes con discapacidad prueban diez deportes paralímpicos en el Complejo Los Llanos.",
-   "resumen": "👉 Jornada del Comité Paralímpico Español celebrada este fin de semana en Santa Lucía de Tirajana. Participaron 28 niños y jóvenes de 7 a 39 años (23 de Canarias) con discapacidad física, intelectual, visual o parálisis cerebral",
-   "enlace": "https://www.santaluciagc.com/una-treintena-de-deportistas-participaron-en-el-draft-paralimpico-de-gran-canaria-en-el-complejo-de-los-llanos/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-11-30-1900-draft-paralimpico-santa-lucia.png",
    "urgente": false
   }
  ]
