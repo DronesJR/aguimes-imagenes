@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-08T06:42:48+00:00",
+ "actualizado": "2026-12-08T12:42:34+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-08T12:42:34+00:00",
+   "titulo": "Prealerta por calima en todas las islas desde las 21:00 de hoy, martes 8 de diciembre; máxima intensidad el miércoles 9.",
+   "resumen": "Personas con enfermedades crónicas o respiratorias: extremen la precaución y sigan los consejos de autoprotección. La DG de Emergencias (PEFMA) espera polvo en suspensión desde la tarde de hoy",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-prealerta-por-calima-en-el-archipielago-6/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-1245-prealerta-calima.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-08T06:42:48+00:00",
    "titulo": "Santa Lucía: voluntarios retiran 118 kg de residuos de la costa de Pozo Izquierdo en el primer plogging.",
@@ -247,14 +255,6 @@
    "resumen": "• Instalación financiada íntegramente con fondos municipales, para el Club de Gimnasia Rítmica Agüimense (más de 70 licencias federativas) Instalación financiada íntegramente con fondos municipales, para el Club de Gimnasia Rítmica Agüimense (más de 70 licencias federativas)",
    "enlace": "https://aguimes.es/el-polideportivo-del-cruce-de-arinaga-estrena-nuevo-tapiz-para-gimnasia-ritmica/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1600-tapiz-gimnasia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-01T12:42:27+00:00",
-   "titulo": "Agüimes: el Pleno del lunes 30 rechazó ampliar a 75 años las concesiones privadas de agua.",
-   "resumen": "• La moción de Roque Aguayro pide al Gobierno de Canarias suprimir la medida del proyecto de Presupuestos 2027 y tramitarla por vía legislativa específica; prolongaría hasta 2115 aprovechamientos que acaban en 2040",
-   "enlace": "https://aguimes.es/el-pleno-rechaza-la-ampliacion-a-75-anos-de-las-concesiones-privadas-para-el-uso-del-agua/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1240-pleno-aguas-75-anos.png",
    "urgente": false
   }
  ]
