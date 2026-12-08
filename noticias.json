@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-08T12:42:34+00:00",
+ "actualizado": "2026-12-08T15:42:51+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-08T15:42:51+00:00",
+   "titulo": "Santa Lucía: Ana Díaz González es elegida Lucía Canaria 2026 por votación popular entre cuatro candidatas.",
+   "resumen": "La elección tuvo lugar en la noche del pregón de las fiestas de Santa Lucía, a cargo de Araceli González. Araceli González reivindicó la hospitalidad y la identidad de Santa Lucía en su pregón",
+   "enlace": "https://www.santaluciagc.com/araceli-gonzalez-reivindica-la-hospitalidad-y-la-identidad-de-santa-lucia-en-un-pregon-cargado-de-memoria-colectiva/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-1555-lucia-canaria-2026.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-08T12:42:34+00:00",
    "titulo": "Prealerta por calima en todas las islas desde las 21:00 de hoy, martes 8 de diciembre; máxima intensidad el miércoles 9.",
@@ -223,38 +231,6 @@
    "resumen": "• Una encargada-capataz agrícola, una auxiliar administrativa y nueve peones agrícolas Una encargada-capataz agrícola, una auxiliar administrativa y nueve peones agrícolas",
    "enlace": "https://www.solactualidad.com/santa-lucia-gestiona-ofrece-empleo-a-11-personas-de-familias-sin-recursos/ver/ver_noticia/id_noticia/37480/volver/inicio/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-0700-santa-lucia-gestiona.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-01T15:42:09+00:00",
-   "titulo": "Ingenio: el vaso de hidroterapia del Centro Deportivo cerrará del 14 de diciembre al 17 de enero.",
-   "resumen": "• Se renueva el sistema de filtración del agua (el 'spa' de la Piscina Municipal) Se renueva el sistema de filtración del agua (el 'spa' de la Piscina Municipal)",
-   "enlace": "https://ingenio.es/se-renueva-el-sistema-de-filtracion-del-vaso-de-hidroterapia-para-mejorar-la-calidad-y-garantizar-un-servicio-mas-eficiente/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1600-hidroterapia-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-01T15:42:09+00:00",
-   "titulo": "Ingenio busca voluntarios (pajes, elfos y apoyo) para la Cabalgata de Reyes 2027 y las visitas a los colegios.",
-   "resumen": "Inscripción con el formulario del cartel (código QR); plazas limitadas. Misiones: dar vida a elfos y pajes, apoyo en montaje y organización, atención al público en el desfile",
-   "enlace": "https://ingenio.es/los-reyes-magos-buscan-pajes-elfos-y-personas-voluntarias-que-les-acompanen-en-su-visita-a-villa-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1600-reyes-voluntarios-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-01T15:42:09+00:00",
-   "titulo": "Ingenio: la antigua calle Arado ya se llama Sor María Jesús Romero, junto a la plaza de La Candelaria.",
-   "resumen": "• Reconocimiento aprobado por unanimidad en el pleno del 28 de octubre de 2024 Reconocimiento aprobado por unanimidad en el pleno del 28 de octubre de 2024",
-   "enlace": "https://ingenio.es/reconocida-la-figura-de-sor-maria-jesus-romero-en-la-villa-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1600-sor-maria-jesus-romero.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-01T15:42:09+00:00",
-   "titulo": "Cruce de Arinaga: el polideportivo estrenó el lunes 30 un tapiz de gimnasia rítmica de 14 x 14 m.",
-   "resumen": "• Instalación financiada íntegramente con fondos municipales, para el Club de Gimnasia Rítmica Agüimense (más de 70 licencias federativas) Instalación financiada íntegramente con fondos municipales, para el Club de Gimnasia Rítmica Agüimense (más de 70 licencias federativas)",
-   "enlace": "https://aguimes.es/el-polideportivo-del-cruce-de-arinaga-estrena-nuevo-tapiz-para-gimnasia-ritmica/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-01-1600-tapiz-gimnasia.png",
    "urgente": false
   }
  ]
