@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-09T15:42:12+00:00",
+ "actualizado": "2026-12-09T18:41:24+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-09T18:41:24+00:00",
+   "titulo": "Agüimes: más de 40 actividades de Navidad en todos los barrios hasta el martes 5 de enero.",
+   "resumen": "Programa completo en PDF en la web del Ayuntamiento (enlace en el primer comentario). Los Gofiones en el Teatro Auditorio: sábado 19 de diciembre",
+   "enlace": "https://aguimes.es/aguimes-celebra-la-navidad-con-mas-de-40-actividades-en-todos-los-barrios/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1850-navidad-aguimes.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-09T15:42:12+00:00",
    "titulo": "Agüimes: las tres OAC estrenan dispositivos para imprimir el justificante de cita previa o pedir cita en persona.",
@@ -215,22 +223,6 @@
    "resumen": "• Francisco García lo explicó en la I Cumbre Municipalista de Gran Canaria (mié 2 dic) Francisco García lo explicó en la I Cumbre Municipalista de Gran Canaria (mié 2 dic)",
    "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/02/alcalde-santa-lucia-tirajana-francisco-137115165.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-2150-santa-lucia-pgo.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-02T15:42:24+00:00",
-   "titulo": "Agüimes compra un solar de 3.400 m² en Las Crucitas (casco) para vivienda pública.",
-   "resumen": "• La compraventa se firmó el martes 1 de diciembre con la familia Rodríguez Romero, propietaria del terreno La compraventa se firmó el martes 1 de diciembre con la familia Rodríguez Romero, propietaria del terreno",
-   "enlace": "https://aguimes.es/el-ayuntamiento-compra-una-parcela-de-mas-de-3-000-m2-en-el-casco-para-vivienda-publica/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-1600-crucitas-vivienda.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-02T15:42:24+00:00",
-   "titulo": "El alcalde de Agüimes defiende en la I Cumbre Municipalista una mejor financiación para los ayuntamientos.",
-   "resumen": "• Óscar Hernández, vicepresidente de la Fecam, intervino este miércoles 2 de diciembre Óscar Hernández, vicepresidente de la Fecam, intervino este miércoles 2 de diciembre",
-   "enlace": "https://aguimes.es/oscar-hernandez-defiende-una-mejor-financiacion-local-en-la-i-cumbre-municipalista/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-1600-cumbre-municipalista.png",
    "urgente": false
   }
  ]
