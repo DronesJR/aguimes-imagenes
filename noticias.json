@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-10T06:42:22+00:00",
+ "actualizado": "2026-12-10T09:42:14+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-10T09:42:14+00:00",
+   "titulo": "Ingenio: la Casa de la Navidad abre del viernes 18 al miércoles 23 de diciembre, de 18:00 a 22:00.",
+   "resumen": "Planes para familias en la Casa de Los Ponce (enlace en el primer comentario). Recorrido por espacios decorados, personajes navideños y animación temática",
+   "enlace": "https://ingenio.es/la-magia-de-la-navidad-llega-a-ingenio-con-la-apertura-de-la-casa-de-la-navidad-2026/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-1000-casa-navidad-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-10T06:42:22+00:00",
    "titulo": "Agüimes aprueba su presupuesto de 2027: 50,5 millones, deuda bancaria cero y sin subir impuestos.",
