@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-09T18:41:24+00:00",
+ "actualizado": "2026-12-10T06:42:22+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-10T06:42:22+00:00",
+   "titulo": "Agüimes aprueba su presupuesto de 2027: 50,5 millones, deuda bancaria cero y sin subir impuestos.",
+   "resumen": "El pleno extraordinario lo aprobó la noche del miércoles 9 de diciembre (enlace en el primer comentario). Un 2,12 % más que en 2026; el IBI se mantiene en el 0,40, el mínimo legal",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/aguimes-aprueba-presupuesto-505-millones-deuda-cero-20261209210726-nt.html",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-0700-presupuesto-2027.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-09T18:41:24+00:00",
    "titulo": "Agüimes: más de 40 actividades de Navidad en todos los barrios hasta el martes 5 de enero.",
@@ -200,30 +208,6 @@
    "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-prealerta-por-calima-en-todas-las-islas/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1250-prealerta-calima.png",
    "urgente": true
-  },
-  {
-   "fecha": "2026-12-02T21:44:00+00:00",
-   "titulo": "Agüimes: Quevedo ofrece hoy, miércoles 2 de diciembre, un concierto sorpresa en el municipio.",
-   "resumen": "• El cantante grancanario celebra ser el artista español más escuchado de 2026 en Spotify (Wrapped) El cantante grancanario celebra ser el artista español más escuchado de 2026 en Spotify (Wrapped)",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/02/quevedo-revoluciona-aguimes-concierto-sorpresa-137119851.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-2150-quevedo-aguimes.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-02T21:44:00+00:00",
-   "titulo": "Vecindario: arrancan las obras de Minova, 106 viviendas de venta libre en la calle Garafía.",
-   "resumen": "• Inversión de 22.037.442 € de la promotora Aurora Homes; licencia concedida en julio y acta de replanteo firmada el mié 2 dic Inversión de 22.037.442 € de la promotora Aurora Homes; licencia concedida en julio y acta de replanteo firmada el mié 2 dic",
-   "enlace": "https://www.canarias7.es/canarias/gran-canaria/aurora-homes-inicia-construccion-106-viviendas-santa-20261202123319-nt.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-2150-aurora-minova.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-02T21:44:00+00:00",
-   "titulo": "Santa Lucía: el nuevo PGO está en evaluación ambiental antes de volver al pleno, según el alcalde.",
-   "resumen": "• Francisco García lo explicó en la I Cumbre Municipalista de Gran Canaria (mié 2 dic) Francisco García lo explicó en la I Cumbre Municipalista de Gran Canaria (mié 2 dic)",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/02/alcalde-santa-lucia-tirajana-francisco-137115165.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-02-2150-santa-lucia-pgo.png",
-   "urgente": false
   }
  ]
 }
