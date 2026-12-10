@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-10T09:42:14+00:00",
+ "actualizado": "2026-12-10T21:41:42+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-10T21:41:42+00:00",
+   "titulo": "Ingenio: abre en La Montañeta el primer centro de Canarias para gestionar colonias felinas (jueves 10 dic).",
+   "resumen": "Solo para gatos de colonias de personas gestoras registradas en el Ayuntamiento; atención con cita previa. Atención veterinaria, quirófano para esterilizaciones (método CER) y coordinación de acogidas y adopciones",
+   "enlace": "https://ingenio.es/ingenio-pone-en-marcha-un-centro-pionero-en-canarias-para-la-gestion-integral-de-las-colonias-felinas/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2145-gestion-colonias-felinas.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-10T21:41:42+00:00",
+   "titulo": "Ingenio recibe el Premio de Excelencia a la Transparencia Digital de Canarias con un 10 sobre 10.",
+   "resumen": "Evaluación de 2025; diplomas entregados el jueves 10 de diciembre en el Paraninfo de la ULPGC. El Ayuntamiento es una de las 149 entidades canarias con 10 puntos",
+   "enlace": "https://ingenio.es/el-ayuntamiento-de-ingenio-recibe-el-premio-de-excelencia-a-la-transparencia-digital-en-canarias-tras-alcanzar-la-maxima-puntuacion/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2146-premio-transparencia-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-10T21:41:42+00:00",
+   "titulo": "Ingenio: el Centro de Estancia Diurna abre su programa navideño, con actividades hasta el 5 de enero.",
+   "resumen": "Empezó el jueves 10 con una mañana de humor; el viernes 11, la Parranda Pal' Ingenio. Miércoles 16: coro del CEIP Claudio de la Torre",
+   "enlace": "https://ingenio.es/el-centro-de-estancia-diurna-de-ingenio-abre-su-programacion-navidena-con-una-manana-de-humor/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2147-ced-ingenio-navidad.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-10T09:42:14+00:00",
    "titulo": "Ingenio: la Casa de la Navidad abre del viernes 18 al miércoles 23 de diciembre, de 18:00 a 22:00.",
@@ -160,62 +184,6 @@
    "enlace": "https://aguimes.es/una-jornada-sobre-los-linajes-canarios-rinde-homenaje-a-catalina-fernandez-guadarteme/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1300-linajes-catalina.png",
    "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T18:42:44+00:00",
-   "titulo": "El Carrizal: el 64º Festival Internacional de Gimnasia Blume volvió el miércoles 2 de diciembre al Chano Melián.",
-   "resumen": "Tras dos años de ausencia por las obras del pabellón, el festival recupera su sesión en Ingenio. Exhibiciones de grupos de Dinamarca, Eslovenia y Lituania, junto a clubes y escuelas de Gran Canaria",
-   "enlace": "https://ingenio.es/el-festival-internacional-de-gimnasia-blume-reune-en-el-carrizal-talento-deportivo-local-e-internacional/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1900-gimnasia-blume.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T15:42:55+00:00",
-   "titulo": "Clubes deportivos de Agüimes: abierto el plazo de las ayudas municipales (123.000 €), 10 días hábiles.",
-   "resumen": "Solicitud con certificado federativo de licencias por género y declaración responsable. El BOP publicó la convocatoria el miércoles 2 de diciembre; el plazo es de diez días hábiles desde el día siguiente",
-   "enlace": "https://aguimes.es/el-ayuntamiento-destina-123-000-euros-en-subvenciones-para-entidades-deportivas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-subvencion-deportiva.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T15:42:55+00:00",
-   "titulo": "Polígono Residencial de Arinaga: fiestas de La Inmaculada y Santa Marta hasta el martes 8 de diciembre.",
-   "resumen": "Programa en la plaza del barrio, este fin de semana y hasta el martes. Vie 4: 21:00 Escala en Hifi de mayores; 22:00 gala del Ballet Sensación",
-   "enlace": "https://aguimes.es/las-fiestas-de-la-inmaculada-y-santa-marta-en-el-poligono-residencial-afrontan-su-recta-final/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-fiestas-poligono.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T15:42:55+00:00",
-   "titulo": "Ingenio: el Pleno del 1 dic reformula el FDCAN; la Escuela de Música Manolito Sánchez, en 2027.",
-   "resumen": "• Se da de baja el Centro Cívico de Carrizal (suspendido): 1.344.259,18 € en 2026 y otros tantos en 2027, imposibles de justificar a tiempo Se da de baja el Centro Cívico de Carrizal (suspendido): 1.344.259,18 € en 2026 y otros tantos en 2027, imposibles de justificar a tiempo",
-   "enlace": "https://ingenio.es/ingenio-reordena-las-inversiones-del-fdcan-para-garantizar-el-aprovechamiento-de-los-fondos-asignados/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-ingenio-fdcan.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T15:42:55+00:00",
-   "titulo": "Las Majoreras (Ingenio): abre Automoción Las Majoreras, compraventa de autocaravanas y vehículos.",
-   "resumen": "Calle Empaquetadora, de lunes a viernes; con cita previa fuera de horario. Inaugurado el miércoles 2 de diciembre por Jacinto Vera Ojeda y su familia, con diez años de experiencia en el sector",
-   "enlace": "https://ingenio.es/abre-sus-puertas-automocion-las-majoreras-un-nuevo-espacio-dedicado-a-la-compraventa-de-autocaravanas-y-vehiculos/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1600-majoreras-automocion.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T12:43:26+00:00",
-   "titulo": "Agüimes: el Teatro Auditorio acogió hoy, jueves 3 de diciembre, una jornada sobre fibromialgia.",
-   "resumen": "• ‘Aspectos biopsicosociales en la Fibromialgia’, organizada por el Ayuntamiento para profesionales sociosanitarios ‘Aspectos biopsicosociales en la Fibromialgia’, organizada por el Ayuntamiento para profesionales sociosanitarios",
-   "enlace": "https://aguimes.es/aguimes-acoge-una-jornada-para-sensibilizar-sobre-las-consecuencias-de-la-fibromialgia/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1300-fibromialgia-jornada.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-03T12:42:27+00:00",
-   "titulo": "Gran Canaria: prealerta por calima desde las 12:00 de mañana, viernes 4 de diciembre.",
-   "resumen": "Las personas con enfermedades crónicas o respiratorias deben extremar la precaución y seguir los consejos de autoprotección. La DG de Emergencias declara la prealerta en todas las islas (PEFMA) por la entrada de polvo en suspensión",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-prealerta-por-calima-en-todas-las-islas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-03-1250-prealerta-calima.png",
-   "urgente": true
   }
  ]
 }
