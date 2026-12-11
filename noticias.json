@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-11T18:41:59+00:00",
+ "actualizado": "2026-12-11T21:41:53+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-11T21:41:53+00:00",
+   "titulo": "Ingenio, 11-13 de diciembre: fiestas de Las Puntillas, teatro infantil gratis y conciertos navideños.",
+   "resumen": "Programación completa del fin de semana en el enlace del primer comentario. Vie 11, 20:00: pregón de las Fiestas de Santa Lucía en Las Puntillas; 20:30 «Mi Navidad en ti», García Lorca",
+   "enlace": "https://ingenio.es/musica-teatro-tradiciones-y-propuestas-navidenas-en-la-agenda-de-actividades-de-la-villa-de-ingenio-para-los-proximos-dias/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-2200-agenda-finde-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-11T18:41:59+00:00",
    "titulo": "Ingenio: el IES tendrá una «Guagua Exprés» de prueba a la salida del mediodía desde enero.",
