@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-10T21:41:42+00:00",
+ "actualizado": "2026-12-11T12:41:52+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-11T12:41:52+00:00",
+   "titulo": "Finaliza la prealerta por fenómenos costeros en Gran Canaria a las 15:00 de hoy, viernes 11 de diciembre.",
+   "resumen": "Terminan las condiciones del mar que justificaron el aviso; sigue las indicaciones oficiales si cambia la situación. Afectaba al litoral este, sur y oeste de Gran Canaria (y a islas occidentales)",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-fenomenos-costeros-en-islas-occidentales-y-gran-canaria-2/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1245-fin-costeros.png",
+   "urgente": true
+  },
+  {
+   "fecha": "2026-12-11T12:41:52+00:00",
+   "titulo": "Agüimes: la escritora de Arinaga Benita López presentó su poemario ‘Anclaje de Puente’ el jueves 10 de diciembre.",
+   "resumen": "Poemas sobre la tierra, el agua, la luz y la memoria del Sureste (enlace en el primer comentario). Encuentro literario en la Casa Museo Orlando Hernández",
+   "enlace": "https://aguimes.es/benita-lopez-presenta-en-aguimes-su-poemario-anclaje-de-puente/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1300-benita-lopez.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-11T12:41:52+00:00",
+   "titulo": "Agüimes: la estructura del Centro de Colectivos La Tablilla ya está ejecutada; tendrá 15 aulas.",
+   "resumen": "16 colectivos, sobre todo de Carnaval, visitaron las obras y trasladaron sus propuestas (enlace en el primer comentario). Ahora se trabaja en instalaciones interiores: redes eléctricas y de saneamiento, aislamientos y acabados",
+   "enlace": "https://aguimes.es/el-ayuntamiento-muestra-a-los-colectivos-el-avance-de-las-obras-del-centro-de-la-tablilla/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1300-tablilla.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-10T21:41:42+00:00",
    "titulo": "Ingenio: abre en La Montañeta el primer centro de Canarias para gestionar colonias felinas (jueves 10 dic).",
