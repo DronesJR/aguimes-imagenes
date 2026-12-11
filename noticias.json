@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-11T12:41:52+00:00",
+ "actualizado": "2026-12-11T18:41:59+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-11T18:41:59+00:00",
+   "titulo": "Ingenio: el IES tendrá una «Guagua Exprés» de prueba a la salida del mediodía desde enero.",
+   "resumen": "Irá del instituto a Los Molinillos, con primera parada en la Avenida de América (enlace en el primer comentario). Pretende agilizar el regreso a casa del alumnado de la parte alta del municipio",
+   "enlace": "https://ingenio.es/la-salida-del-ies-ingenio-contara-con-una-guagua-expres-para-mejorar-el-transporte-del-alumnado/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1900-guagua-expres-ies-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-11T18:41:59+00:00",
+   "titulo": "Ingenio incorpora dos vehículos 100 % eléctricos a la flota municipal, presentados el viernes 11 de diciembre.",
+   "resumen": "Dos Suzuki e VITARA, pagados por el Cabildo con el PCA 2026 (enlace en el primer comentario). Adjudicados por 59.640 € (financiación concedida: 60.000 €)",
+   "enlace": "https://ingenio.es/dos-nuevos-vehiculos-100-electricos-se-incorporan-a-la-flota-municipal-del-ayuntamiento-de-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1900-vehiculos-electricos-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-11T12:41:52+00:00",
    "titulo": "Finaliza la prealerta por fenómenos costeros en Gran Canaria a las 15:00 de hoy, viernes 11 de diciembre.",
@@ -175,38 +191,6 @@
    "resumen": "Con motivo del Día Internacional de las Personas con Discapacidad. Campo Municipal de Fútbol Las Palmitas Adolfo Gopar Bolaños, viernes 4 de diciembre",
    "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/04/centenar-escolares-reivindican-mundo-barreras-137200066.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-2200-santalucia-aulas-enclave.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-04T15:42:13+00:00",
-   "titulo": "Ingenio: terminada la repavimentación en La Longuera y El Burrero; en marcha dos proyectos más.",
-   "resumen": "• Finalizados hace más de un mes los trabajos en 13 calles de La Longuera y El Burrero (208.669,94 € adjudicados; 220.000 € del Cabildo, PCA) Finalizados hace más de un mes los trabajos en 13 calles de La Longuera y El Burrero (208.669,94 € adjudicados; 220.000 € del Cabildo, PCA)",
-   "enlace": "https://ingenio.es/la-mejora-de-la-seguridad-vial-continua-avanzando-con-nuevas-actuaciones-de-repavimentacion-en-el-municipio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1600-ingenio-repavimentacion.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-04T15:42:13+00:00",
-   "titulo": "Ingenio: candidaturas a Honores y Distinciones 2026 hasta el lunes 21 de diciembre.",
-   "resumen": "Preséntalas en el Registro Municipal o en la Sede Electrónica. Plazo de 15 días hábiles (30 nov-21 dic), según el BOP nº 142 del 27 nov",
-   "enlace": "https://ingenio.es/ingenio-abre-el-plazo-para-la-presentacion-de-candidaturas-a-los-honores-y-distinciones-2026/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1600-ingenio-honores.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-04T12:42:41+00:00",
-   "titulo": "Agüimes: ‘Agüimes en cinco cuerdas’ reúne a tres timplistas el sábado 12 de diciembre a las 19:30.",
-   "resumen": "Entradas a 10 € en tureservaonline.es. Teatro Auditorio Agüimes, sábado 12 de diciembre, 19:30",
-   "enlace": "https://aguimes.es/german-lopez-benito-cabrera-y-el-colorao-ofrecen-una-oda-al-timple-en-el-teatro-auditorio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1300-timple-cinco-cuerdas.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-04T12:42:41+00:00",
-   "titulo": "Agüimes: el viernes 11 de diciembre, jornada sobre linajes canarios y homenaje a Catalina Fernández Guadarteme.",
-   "resumen": "17:30 ofrenda floral (plaza de San Antón); 18:00 conferencias en el Salón de Plenos. Programa ‘El espacio heredado y el mestizaje canario’, organizado por el Cabildo de Gran Canaria",
-   "enlace": "https://aguimes.es/una-jornada-sobre-los-linajes-canarios-rinde-homenaje-a-catalina-fernandez-guadarteme/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-1300-linajes-catalina.png",
    "urgente": false
   }
  ]
