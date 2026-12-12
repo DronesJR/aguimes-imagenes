@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-11T21:41:53+00:00",
+ "actualizado": "2026-12-12T12:41:33+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-12T12:41:33+00:00",
+   "titulo": "Agüimes rindió homenaje a Catalina Fernández Guanarteme, la última princesa indígena de Gran Canaria.",
+   "resumen": "Ofrenda floral en la plaza de San Antón y jornada sobre linajes canarios el viernes 11 (enlace en el primer comentario). Conferencia del catedrático emérito Manuel Lobo Cabrera en el Salón de Plenos",
+   "enlace": "https://aguimes.es/una-ofrenda-floral-y-una-jornada-homenajean-el-legado-de-catalina-fernandez-guanarteme/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-12-1300-catalina-guanarteme.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-11T21:41:53+00:00",
    "titulo": "Ingenio, 11-13 de diciembre: fiestas de Las Puntillas, teatro infantil gratis y conciertos navideños.",
@@ -191,14 +199,6 @@
    "resumen": "Reconocimiento a deportistas, clubes, empresas y centros educativos del municipio. Teatro Víctor Jara, jueves 3 de diciembre; presentó la actriz Yanely Hernández",
    "enlace": "https://www.santaluciagc.com/el-ayuntamiento-reconoce-a-deportistas-clubs-empresas-y-entidades-con-los-premios-siente-el-movimiento/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-05-1240-santalucia-siente-el-movimiento.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-04T21:42:45+00:00",
-   "titulo": "Santa Lucía de Tirajana: 114 escolares celebran el viernes 4 de diciembre un encuentro por un mundo sin barreras.",
-   "resumen": "Con motivo del Día Internacional de las Personas con Discapacidad. Campo Municipal de Fútbol Las Palmitas Adolfo Gopar Bolaños, viernes 4 de diciembre",
-   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/04/centenar-escolares-reivindican-mundo-barreras-137200066.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-04-2200-santalucia-aulas-enclave.png",
    "urgente": false
   }
  ]
