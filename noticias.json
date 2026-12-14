@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-13T15:41:25+00:00",
+ "actualizado": "2026-12-14T15:42:06+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-14T15:42:06+00:00",
+   "titulo": "Agüimes: Cuento de Navidad, convivencia de mayores y Chiquiplan en Las Rosas, del lunes 14 al viernes 18 de diciembre.",
+   "resumen": "Lunes 14, 18:30, Teatro Auditorio: 'Cuento de Navidad' (entrada gratuita, previa solicitud en la Escuela de Música, Danza y Teatro). Miércoles 16, 11:00: Convivencia de Navidad de Mayores; 17:00: Festival de Navidad de Gimnasia y Bailes Modernos en el Polideportivo del Cruce de Arinaga",
+   "enlace": "https://aguimes.es/musica-danza-y-actividades-infantiles-llenaran-de-espiritu-navideno-esta-semana-en-aguimes/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-agenda-navidad-aguimes.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-14T15:42:06+00:00",
+   "titulo": "Ingenio: 17 personas empiezan hoy, lunes 14 de diciembre, un plan de empleo de seis meses.",
+   "resumen": "Trabajarán en caminos rurales, limpieza del litoral y zonas verdes hasta el 13 de junio de 2027. Plan de Empleo para Unidades Familiares Sin Recursos Villa de Ingenio 2026",
+   "enlace": "https://ingenio.es/17-personas-se-incorporan-a-un-nuevo-plan-de-empleo-para-mejorar-caminos-rurales-litoral-y-zonas-verdes-de-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-plan-empleo-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-14T15:42:06+00:00",
+   "titulo": "Ingenio: 289 personas mayores celebraron el viernes 11 de diciembre su Almuerzo de Convivencia de Navidad.",
+   "resumen": "Fue en la Finca La Granja, de 13:00 a 18:00, organizado por la Concejalía de Mayores. Actuación musical de Yaracuy y sorteo de dos cestas navideñas",
+   "enlace": "https://ingenio.es/ingenio-reune-a-cerca-de-290-mayores-en-su-tradicional-almuerzo-de-convivencia-de-navidad/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-almuerzo-mayores-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-13T15:41:25+00:00",
    "titulo": "Cruce de Arinaga: Konestilo gana la Final de la Liga Nacional de Graffiti y deja un mural de 75 metros.",
@@ -159,30 +183,6 @@
    "resumen": "Las funciones son a las 18:00 en la carpa de la plaza; desde las 17:00, talleres de pintacaras y muñecotes. Sáb 12: «Corazón Valiente»",
    "enlace": "https://ingenio.es/el-ix-festival-de-teatro-familiar-villa-de-ingenio-llenara-de-fantasia-y-diversion-la-navidad-ingeniense-con-tres-espectaculos-gratuitos/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1845-teatro-familiar-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-07T15:41:29+00:00",
-   "titulo": "Cruce de Arinaga: final de la Liga Nacional de Graffiti del 11 al 13 de diciembre, con pintura en directo.",
-   "resumen": "El público puede ver la pintura en directo en el exterior de la Ciudad Deportiva: vie 11 y sáb 12 de 8:00 a 19:00; premios el dom 13 a las 12:00. Nueve artistas clasificados y artistas canarios invitados pintarán unos 75 metros lineales con el deporte como tema",
-   "enlace": "https://aguimes.es/aguimes-acoge-la-final-de-la-liga-nacional-de-graffiti-con-un-gran-mural-dedicado-al-deporte/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1545-graffiti-liga-nacional.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-07T12:42:10+00:00",
-   "titulo": "Fin de la prealerta por calima en todas las islas desde las 12:30 de hoy, lunes 7 de diciembre.",
-   "resumen": "Han terminado las condiciones meteorológicas que justificaron el aviso; la situación se da por finalizada. La DG de Emergencias del Gobierno de Canarias finaliza la prealerta (PEFMA) declarada el 3 de diciembre",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-calima-en-el-archipielago/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1245-fin-prealerta-calima.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-07T12:42:10+00:00",
-   "titulo": "Agüimes: pleno extraordinario del Presupuesto General 2027 el miércoles 9 de diciembre a las 20:00.",
-   "resumen": "Puede seguirse en directo en aguimes.es, en las redes del Ayuntamiento y en Radio Agüimes (104.5 FM). Único punto del orden del día: Presupuesto General 2027",
-   "enlace": "https://aguimes.es/pleno-extraordinario-para-el-debate-del-presupuesto-municipal-de-2027/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1300-pleno-presupuesto-2027.png",
    "urgente": false
   }
  ]
