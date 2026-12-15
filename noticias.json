@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-15T06:42:36+00:00",
+ "actualizado": "2026-12-15T15:42:01+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-15T15:42:01+00:00",
+   "titulo": "El Carrizal: Encuentro de Villancicos el viernes 18 de diciembre, 18:30, en la Iglesia del Buen Suceso.",
+   "resumen": "Abierto a toda la ciudadanía; cada grupo interpreta dos villancicos. Organiza la AFG Los Salineros, que también actúa como anfitriona",
+   "enlace": "https://ingenio.es/tradicional-encuentro-de-villancicos-este-viernes-en-la-iglesia-del-buen-suceso/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-1600-villancicos-carrizal.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-15T15:42:01+00:00",
+   "titulo": "Las caladoras y tomateras de Ingenio y El Carrizal representan a Gran Canaria en la III Guía Canaria de Sabias Guías Intérpretes.",
+   "resumen": "El acto de reconocimiento fue el lunes 14 de diciembre en el Centro Cultural García Lorca. Participaron unos 80 escolares de los CEIP Poeta Tomás Morales y Doctor Juan Espino Sánchez, y una quincena de mujeres sabias",
+   "enlace": "https://ingenio.es/caladoras-y-tomateras-de-ingenio-y-el-carrizal-representan-a-gran-canaria-en-la-iii-guia-canaria-de-sabias-guias-interpretes/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-1600-sabias-guias-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-15T15:42:01+00:00",
+   "titulo": "Ingenio cede a la Asociación de Mujeres Gitanas Romi Camela Nakenar un local en Cuesta Caballero.",
+   "resumen": "Entrega de llaves este martes 15 de diciembre; la asociación prepara talleres de formación e inclusión sociolaboral. Cesión temporal, gratuita y no exclusiva de parte de la primera planta, con vigencia inicial de un año",
+   "enlace": "https://ingenio.es/la-asociacion-de-mujeres-gitanas-romi-camela-nakenar-contara-con-un-espacio-municipal-en-ingenio-para-impulsar-sus-proyectos-sociales-y-comunitarios/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-1600-espacio-romi-camela.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-15T06:42:36+00:00",
    "titulo": "Santa Lucía de Tirajana mantiene hasta 2030 el certificado de Destino Turístico Starlight.",
@@ -175,22 +199,6 @@
    "resumen": "La elección tuvo lugar en la noche del pregón de las fiestas de Santa Lucía, a cargo de Araceli González. Araceli González reivindicó la hospitalidad y la identidad de Santa Lucía en su pregón",
    "enlace": "https://www.santaluciagc.com/araceli-gonzalez-reivindica-la-hospitalidad-y-la-identidad-de-santa-lucia-en-un-pregon-cargado-de-memoria-colectiva/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-1555-lucia-canaria-2026.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-08T12:42:34+00:00",
-   "titulo": "Prealerta por calima en todas las islas desde las 21:00 de hoy, martes 8 de diciembre; máxima intensidad el miércoles 9.",
-   "resumen": "Personas con enfermedades crónicas o respiratorias: extremen la precaución y sigan los consejos de autoprotección. La DG de Emergencias (PEFMA) espera polvo en suspensión desde la tarde de hoy",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-prealerta-por-calima-en-el-archipielago-6/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-1245-prealerta-calima.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-08T06:42:48+00:00",
-   "titulo": "Santa Lucía: voluntarios retiran 118 kg de residuos de la costa de Pozo Izquierdo en el primer plogging.",
-   "resumen": "Actividad del Programa de Divulgación Medioambiental, con la Asociación Canaria de Educación Forestal Fénix. Se recogieron sobre todo toallitas, plásticos, botellas y colillas",
-   "enlace": "https://www.santaluciagc.com/mas-de-cien-kilos-de-residuos-recogidos-durante-la-primera-actividad-del-programa-de-divulgacion-medioambiental/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-0640-plogging-pozo-izquierdo.png",
    "urgente": false
   }
  ]
