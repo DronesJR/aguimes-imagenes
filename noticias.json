@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-14T15:42:06+00:00",
+ "actualizado": "2026-12-15T06:42:36+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-15T06:42:36+00:00",
+   "titulo": "Santa Lucía de Tirajana mantiene hasta 2030 el certificado de Destino Turístico Starlight.",
+   "resumen": "El Ayuntamiento seguirá reduciendo la contaminación lumínica y organizando observaciones astronómicas. La Fundación Starlight renueva el certificado, concedido por primera vez en 2022 y revisado en 2024",
+   "enlace": "https://www.santaluciagc.com/santa-lucia-de-tirajana-renueva-el-certificado-de-municipio-destino-turistico-starlight-hasta-2030/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-0700-starlight-santa-lucia.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-15T06:42:36+00:00",
+   "titulo": "Santa Lucía de Tirajana: baile de taifas el 18, jornada de identidad el 19 y romería el 20 de diciembre.",
+   "resumen": "Tras el día grande del 13, las fiestas siguen hasta la Romería de Los Labradores del domingo 20. Viernes 18, 21:00: Baile de Taifas en el Teleclub (con vestimenta canaria) y serenata",
+   "enlace": "https://www.santaluciagc.com/santa-lucia-celebra-el-dia-grande-de-sus-fiestas-con-la-procesion-la-ofrenda-y-el-hermanamiento-con-lulea/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-0700-fiestas-santa-lucia.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-14T15:42:06+00:00",
    "titulo": "Agüimes: Cuento de Navidad, convivencia de mayores y Chiquiplan en Las Rosas, del lunes 14 al viernes 18 de diciembre.",
@@ -175,14 +191,6 @@
    "resumen": "Actividad del Programa de Divulgación Medioambiental, con la Asociación Canaria de Educación Forestal Fénix. Se recogieron sobre todo toallitas, plásticos, botellas y colillas",
    "enlace": "https://www.santaluciagc.com/mas-de-cien-kilos-de-residuos-recogidos-durante-la-primera-actividad-del-programa-de-divulgacion-medioambiental/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-0640-plogging-pozo-izquierdo.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-07T18:42:30+00:00",
-   "titulo": "Ingenio: tres obras de teatro familiar gratis en la Plaza de La Candelaria (12, 19 y 27 de diciembre).",
-   "resumen": "Las funciones son a las 18:00 en la carpa de la plaza; desde las 17:00, talleres de pintacaras y muñecotes. Sáb 12: «Corazón Valiente»",
-   "enlace": "https://ingenio.es/el-ix-festival-de-teatro-familiar-villa-de-ingenio-llenara-de-fantasia-y-diversion-la-navidad-ingeniense-con-tres-espectaculos-gratuitos/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-07-1845-teatro-familiar-ingenio.png",
    "urgente": false
   }
  ]
