@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-16T15:42:24+00:00",
+ "actualizado": "2026-12-16T18:42:06+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-16T18:42:06+00:00",
+   "titulo": "Agüimes: cerca de 200 mayores celebraron su almuerzo de Navidad en el Cruce de Arinaga.",
+   "resumen": "Fue este miércoles 16 de diciembre en el Recinto Ferial, con música, juegos y sorteo de regalos. Organizó el Ayuntamiento con la Asociación de Mayores Arigánez",
+   "enlace": "https://aguimes.es/cerca-de-200-mayores-celebran-su-tradicional-almuerzo-de-navidad-en-el-recinto-ferial/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1900-almuerzo-mayores-aguimes.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-16T15:42:24+00:00",
    "titulo": "Ingenio: jornada solidaria con recogida de juguetes el domingo 20 de diciembre en la Plaza de la Candelaria.",
@@ -223,14 +231,6 @@
    "resumen": "El pleno extraordinario lo aprobó la noche del miércoles 9 de diciembre (enlace en el primer comentario). Un 2,12 % más que en 2026; el IBI se mantiene en el 0,40, el mínimo legal",
    "enlace": "https://www.canarias7.es/canarias/gran-canaria/aguimes-aprueba-presupuesto-505-millones-deuda-cero-20261209210726-nt.html",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-0700-presupuesto-2027.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-09T18:41:24+00:00",
-   "titulo": "Agüimes: más de 40 actividades de Navidad en todos los barrios hasta el martes 5 de enero.",
-   "resumen": "Programa completo en PDF en la web del Ayuntamiento (enlace en el primer comentario). Los Gofiones en el Teatro Auditorio: sábado 19 de diciembre",
-   "enlace": "https://aguimes.es/aguimes-celebra-la-navidad-con-mas-de-40-actividades-en-todos-los-barrios/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1850-navidad-aguimes.png",
    "urgente": false
   }
  ]
