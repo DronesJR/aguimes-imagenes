@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-15T15:42:01+00:00",
+ "actualizado": "2026-12-16T06:42:26+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-16T06:42:26+00:00",
+   "titulo": "Taxis de Santa Lucía: la mayoría ya tiene botón del pánico conectado con la Policía Local.",
+   "resumen": "El conductor lo pulsa ante una situación de riesgo y los agentes hablan con él y ven el interior del taxi. La comunicación entre policías y conductores queda grabada",
+   "enlace": "https://www.santaluciagc.com/los-taxistas-de-santa-lucia-ya-tienen-el-boton-del-panico-que-les-conecta-con-la-policia-local/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-0700-taxis-boton-panico.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-15T15:42:01+00:00",
    "titulo": "El Carrizal: Encuentro de Villancicos el viernes 18 de diciembre, 18:30, en la Iglesia del Buen Suceso.",
@@ -192,14 +200,6 @@
    "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-prealerta-por-fenomenos-costeros-en-las-islas-occidentales-y-gran-canaria/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1545-prealerta-costeros.png",
    "urgente": true
-  },
-  {
-   "fecha": "2026-12-08T15:42:51+00:00",
-   "titulo": "Santa Lucía: Ana Díaz González es elegida Lucía Canaria 2026 por votación popular entre cuatro candidatas.",
-   "resumen": "La elección tuvo lugar en la noche del pregón de las fiestas de Santa Lucía, a cargo de Araceli González. Araceli González reivindicó la hospitalidad y la identidad de Santa Lucía en su pregón",
-   "enlace": "https://www.santaluciagc.com/araceli-gonzalez-reivindica-la-hospitalidad-y-la-identidad-de-santa-lucia-en-un-pregon-cargado-de-memoria-colectiva/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-08-1555-lucia-canaria-2026.png",
-   "urgente": false
   }
  ]
 }
