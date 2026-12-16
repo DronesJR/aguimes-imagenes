@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-16T09:42:23+00:00",
+ "actualizado": "2026-12-16T12:42:12+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-16T12:42:12+00:00",
+   "titulo": "Agüimes: Los Gofiones dan su Concierto de Navidad el sábado 19 de diciembre; quedaban 37 entradas.",
+   "resumen": "Últimas entradas, a 10 €, en tureservaonline.es (pases a las 18:00 y a las 21:00). Teatro Auditorio de Agüimes; 13.ª edición ininterrumpida desde 2013",
+   "enlace": "https://aguimes.es/los-gofiones-ofrecen-su-esperado-concierto-de-navidad-este-sabado-en-el-teatro-auditorio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1300-gofiones-concierto-navidad.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-16T09:42:23+00:00",
    "titulo": "Agüimes, Ingenio y Santa Lucía: huelga indefinida de basuras desde el domingo 20 de diciembre.",
