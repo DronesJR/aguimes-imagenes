@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-16T12:42:12+00:00",
+ "actualizado": "2026-12-16T15:42:24+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-16T15:42:24+00:00",
+   "titulo": "Ingenio: jornada solidaria con recogida de juguetes el domingo 20 de diciembre en la Plaza de la Candelaria.",
+   "resumen": "Lleva un juguete: de 10:00 a 20:00 horas, para las familias que más lo necesitan. 12:00: Encuentro de Murgas Infantiles (Los Trapasitos, Los Legañositos, Los Chachitos, Los Legañosos y Las Legañosas)",
+   "enlace": "https://ingenio.es/ingenio-celebra-una-gran-jornada-solidaria-con-recogida-de-juguetes-encuentro-de-murgas-infantiles-y-mercadillo-del-coleccionista/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1600-jornada-solidaria.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-16T15:42:24+00:00",
+   "titulo": "Ingenio y El Carrizal: agenda navideña de los barrios, del 18 de diciembre al 3 de enero.",
+   "resumen": "Casi todas las citas piden un juguete solidario; consulta tu barrio. Vie 18, 19:00: torneo de zanga y recogida de juguetes en Barrio Nuevo",
+   "enlace": "https://ingenio.es/la-navidad-llena-de-actividades-los-barrios-de-ingenio-y-el-carrizal-con-propuestas-vecinales-y-solidarias/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1600-navidad-barrios.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-16T15:42:24+00:00",
+   "titulo": "Ingenio: la reforma de los aseos de la Plaza de la Candelaria está cerca de terminar.",
+   "resumen": "Faltan por llegar algunas piezas; no se ha anunciado fecha de apertura. Pasarán de dos a tres estancias y se adaptan a la normativa",
+   "enlace": "https://ingenio.es/avanzan-los-trabajos-de-renovacion-de-los-aseos-de-la-plaza-de-la-candelaria/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1600-aseos-candelaria.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-16T15:42:24+00:00",
+   "titulo": "Ingenio y Agüimes: presentado el documental ‘Cantón del Oriente – A orillas del Guayadeque’.",
+   "resumen": "Se dividirá en episodios para difundirlo en redes sociales. Dirigido por Jonay Guerra, casi una hora de duración",
+   "enlace": "https://ingenio.es/canton-del-oriente-a-orillas-del-guayadeque-rescata-el-legado-de-las-antiguas-poblaciones-canarias-a-traves-de-los-solsticios/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1600-documental-guayadeque.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-16T12:42:12+00:00",
    "titulo": "Agüimes: Los Gofiones dan su Concierto de Navidad el sábado 19 de diciembre; quedaban 37 entradas.",
@@ -200,22 +232,6 @@
    "enlace": "https://aguimes.es/aguimes-celebra-la-navidad-con-mas-de-40-actividades-en-todos-los-barrios/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1850-navidad-aguimes.png",
    "urgente": false
-  },
-  {
-   "fecha": "2026-12-09T15:42:12+00:00",
-   "titulo": "Agüimes: las tres OAC estrenan dispositivos para imprimir el justificante de cita previa o pedir cita en persona.",
-   "resumen": "Para el justificante basta el DNI usado en la reserva en citaprevia.aguimes.es; en la oficina, nombre, apellidos y DNI. OAC en el casco (C/ Dr. Joaquín Artiles, 1), Cruce de Arinaga (av. Ansite, C.C. La Zafra) y Arinaga (av. Polizón)",
-   "enlace": "https://aguimes.es/las-oficinas-de-atencion-a-la-ciudadania-oac-incorporan-nuevos-dispositivos-para-cita-previa/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1600-oac-cita-previa.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-09T15:41:36+00:00",
-   "titulo": "Prealerta por fenómenos costeros en Gran Canaria desde las 18:00 de hoy, miércoles 9 de diciembre.",
-   "resumen": "Evita el litoral y los paseos marítimos; sigue los consejos de autoprotección de Emergencias. Afecta al litoral este, sur y oeste de Gran Canaria (y a islas occidentales)",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-prealerta-por-fenomenos-costeros-en-las-islas-occidentales-y-gran-canaria/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-09-1545-prealerta-costeros.png",
-   "urgente": true
   }
  ]
 }
