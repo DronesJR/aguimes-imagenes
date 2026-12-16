@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-16T06:42:26+00:00",
+ "actualizado": "2026-12-16T09:42:23+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-16T09:42:23+00:00",
+   "titulo": "Agüimes, Ingenio y Santa Lucía: huelga indefinida de basuras desde el domingo 20 de diciembre.",
+   "resumen": "Aún no se han confirmado los servicios mínimos ni si habrá acuerdo antes del domingo. La plantilla respaldó la huelga en referéndum; el comité de empresa denuncia ocho años de congelación salarial",
+   "enlace": "https://returcan.com/el-sureste-de-gran-canaria-afronta-una-huelga-indefinida-de-recogida-de-residuos-en-plena-navidad/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1000-huelga-basuras.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-16T06:42:26+00:00",
    "titulo": "Taxis de Santa Lucía: la mayoría ya tiene botón del pánico conectado con la Policía Local.",
