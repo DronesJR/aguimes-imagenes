@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-16T18:42:06+00:00",
+ "actualizado": "2026-12-17T15:41:58+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-17T15:41:58+00:00",
+   "titulo": "Santa Lucía de Tirajana: el pleno aprueba un diagnóstico de accesibilidad (jueves 17 de diciembre).",
+   "resumen": "Se estudiarán las barreras arquitectónicas del municipio y se informará al pleno y a las asociaciones de discapacidad. Tres mociones aprobadas por unanimidad: accesibilidad universal, patrimonio gráfico y recuperar una oficina bancaria presencial en Santa Lucía casco",
+   "enlace": "https://www.santaluciagc.com/el-pleno-aprueba-la-elaboracion-de-un-diagnostico-de-accesibilidad-para-la-eliminacion-de-las-barreras-arquitectonicas/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1600-pleno-santa-lucia.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-17T15:41:58+00:00",
+   "titulo": "Vecindario: el podcast Jilorio Cultural se graba con público el sábado 19 de diciembre, 11:00.",
+   "resumen": "Para asistir hay que inscribirse a través del Punto J. Último programa de la temporada, en el Molino Pérez Gil, con música en directo",
+   "enlace": "https://www.santaluciagc.com/el-podcast-jilorio-cultural-cierra-la-temporada-este-sabado-con-musica-y-hablando-de-identidad-en-el-molino-perez-gil/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1600-jilorio-cultural.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-16T18:42:06+00:00",
    "titulo": "Agüimes: cerca de 200 mayores celebraron su almuerzo de Navidad en el Cruce de Arinaga.",
@@ -215,22 +231,6 @@
    "resumen": "Empezó el jueves 10 con una mañana de humor; el viernes 11, la Parranda Pal' Ingenio. Miércoles 16: coro del CEIP Claudio de la Torre",
    "enlace": "https://ingenio.es/el-centro-de-estancia-diurna-de-ingenio-abre-su-programacion-navidena-con-una-manana-de-humor/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2147-ced-ingenio-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-10T09:42:14+00:00",
-   "titulo": "Ingenio: la Casa de la Navidad abre del viernes 18 al miércoles 23 de diciembre, de 18:00 a 22:00.",
-   "resumen": "Planes para familias en la Casa de Los Ponce (enlace en el primer comentario). Recorrido por espacios decorados, personajes navideños y animación temática",
-   "enlace": "https://ingenio.es/la-magia-de-la-navidad-llega-a-ingenio-con-la-apertura-de-la-casa-de-la-navidad-2026/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-1000-casa-navidad-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-10T06:42:22+00:00",
-   "titulo": "Agüimes aprueba su presupuesto de 2027: 50,5 millones, deuda bancaria cero y sin subir impuestos.",
-   "resumen": "El pleno extraordinario lo aprobó la noche del miércoles 9 de diciembre (enlace en el primer comentario). Un 2,12 % más que en 2026; el IBI se mantiene en el 0,40, el mínimo legal",
-   "enlace": "https://www.canarias7.es/canarias/gran-canaria/aguimes-aprueba-presupuesto-505-millones-deuda-cero-20261209210726-nt.html",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-0700-presupuesto-2027.png",
    "urgente": false
   }
  ]
