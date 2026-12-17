@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-17T15:41:58+00:00",
+ "actualizado": "2026-12-17T18:42:04+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-17T18:42:04+00:00",
+   "titulo": "Ingenio: bares y locales de ocio podrán cerrar a las 5:00 el 25 de diciembre y a las 6:00 el 1 de enero.",
+   "resumen": "Después de la hora de cierre, el desalojo no podrá pasar de 30 minutos. Afecta a restauración, ocio y espectáculos públicos con licencia, comunicación previa o declaración responsable",
+   "enlace": "https://ingenio.es/establecimientos-de-restauracion-y-ocio-podran-ampliar-su-horario-en-nochebuena-y-nochevieja-2/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-horarios-navidad-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-17T18:42:04+00:00",
+   "titulo": "Lomo Algodones (Ingenio): renovada la zona infantil del Parque María Tomasa, con nuevos juegos y pavimento.",
+   "resumen": "Ya empiezan las obras en los parques de La Capellanía y La Jurada. Nuevos elementos de juego, pavimento amortiguante y césped artificial de colores; el área se ha ampliado",
+   "enlace": "https://ingenio.es/renovado-el-espacio-infantil-en-el-parque-maria-tomasa-de-lomo-algodones/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-parque-maria-tomasa-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-17T18:42:04+00:00",
+   "titulo": "El Carrizal: la biblioteca programa cuentos, lecturas navideñas y cine hasta el 23 de diciembre.",
+   "resumen": "Lugar: Biblioteca Municipal Agustín Ramírez Alemán, El Carrizal (Ingenio). Hoy jueves 17, 17:30: narración oral familiar con Celia Sánchez",
+   "enlace": "https://ingenio.es/cuentos-lecturas-navidenas-y-cine-documental-en-la-biblioteca-municipal-agustin-ramirez-aleman/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-biblioteca-carrizal-navidad.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-17T15:41:58+00:00",
    "titulo": "Santa Lucía de Tirajana: el pleno aprueba un diagnóstico de accesibilidad (jueves 17 de diciembre).",
