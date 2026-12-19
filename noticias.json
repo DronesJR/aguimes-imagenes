@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-17T18:42:04+00:00",
+ "actualizado": "2026-12-19T09:41:56+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-19T09:41:56+00:00",
+   "titulo": "Ingenio: agenda del fin de semana, del viernes 18 al domingo 20 de diciembre.",
+   "resumen": "Sábado: Blancanieves (18:00, gratis) y Ignatius Farray (20:30); domingo: evento solidario en la Plaza de La Candelaria. Sábado 19, 18:00: teatro infantil «Blancanieves, más allá del espejo» en la carpa de la Plaza de la Candelaria (entrada gratuita; talleres desde las 17:00)",
+   "enlace": "https://ingenio.es/agenda-de-actividades-de-la-villa-de-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-agenda-ingenio-finde.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-19T09:41:56+00:00",
+   "titulo": "Ingenio: cuentacuentos y talleres infantiles de Reyes Magos, de 17:00 a 20:00, desde este sábado 19.",
+   "resumen": "Parque Néstor Álamo, sábados y domingos: 19-20 y 26-27 de dic y 2-3 de ene. «La verdadera historia de los Reyes Magos»: cuentacuentos con los pajes de Sus Majestades y un cuarto rey mago",
+   "enlace": "https://ingenio.es/la-magia-navidena-se-refuerza-en-el-parque-nestor-alamo-con-cuentos-y-talleres-infantiles/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-talleres-reyes-nestor-alamo.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-19T09:41:56+00:00",
+   "titulo": "Vecindario: el Teatro Víctor Jara presenta 33 espectáculos de febrero a julio de 2027.",
+   "resumen": "Las entradas ya están a la venta en el Ateneo Municipal, en tureservaonline.es y en taquilla; en las próximas semanas se irán abriendo más. Abre «Franca» el viernes 5 de febrero; Antonia San Juan, «Saber y perder», sábado 3 de abril",
+   "enlace": "https://www.santaluciagc.com/antonia-san-juan-maria-galiana-ignatius-kike-perez-dyango-marwan-y-macaco-en-la-programacion-del-victor-jara/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-victor-jara-programacion.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-19T09:41:56+00:00",
+   "titulo": "Ingenio: la Policía Local refuerza la vigilancia en Carlos V y El Ejido hasta el 5 de enero.",
+   "resumen": "Patrullas de mañana y tarde, adaptadas al horario de los comercios. Dispositivo especial de seguridad, tráfico y atención a la ciudadanía, con la unidad canina",
+   "enlace": "https://ingenio.es/la-policia-local-de-ingenio-refuerza-la-vigilancia-en-las-zonas-comerciales-abiertas-durante-la-campana-navidena/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-policia-ingenio-navidad.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-17T18:42:04+00:00",
    "titulo": "Ingenio: bares y locales de ocio podrán cerrar a las 5:00 el 25 de diciembre y a las 6:00 el 1 de enero.",
@@ -183,78 +215,6 @@
    "resumen": "Ofrenda floral en la plaza de San Antón y jornada sobre linajes canarios el viernes 11 (enlace en el primer comentario). Conferencia del catedrático emérito Manuel Lobo Cabrera en el Salón de Plenos",
    "enlace": "https://aguimes.es/una-ofrenda-floral-y-una-jornada-homenajean-el-legado-de-catalina-fernandez-guanarteme/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-12-1300-catalina-guanarteme.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-11T21:41:53+00:00",
-   "titulo": "Ingenio, 11-13 de diciembre: fiestas de Las Puntillas, teatro infantil gratis y conciertos navideños.",
-   "resumen": "Programación completa del fin de semana en el enlace del primer comentario. Vie 11, 20:00: pregón de las Fiestas de Santa Lucía en Las Puntillas; 20:30 «Mi Navidad en ti», García Lorca",
-   "enlace": "https://ingenio.es/musica-teatro-tradiciones-y-propuestas-navidenas-en-la-agenda-de-actividades-de-la-villa-de-ingenio-para-los-proximos-dias/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-2200-agenda-finde-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-11T18:41:59+00:00",
-   "titulo": "Ingenio: el IES tendrá una «Guagua Exprés» de prueba a la salida del mediodía desde enero.",
-   "resumen": "Irá del instituto a Los Molinillos, con primera parada en la Avenida de América (enlace en el primer comentario). Pretende agilizar el regreso a casa del alumnado de la parte alta del municipio",
-   "enlace": "https://ingenio.es/la-salida-del-ies-ingenio-contara-con-una-guagua-expres-para-mejorar-el-transporte-del-alumnado/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1900-guagua-expres-ies-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-11T18:41:59+00:00",
-   "titulo": "Ingenio incorpora dos vehículos 100 % eléctricos a la flota municipal, presentados el viernes 11 de diciembre.",
-   "resumen": "Dos Suzuki e VITARA, pagados por el Cabildo con el PCA 2026 (enlace en el primer comentario). Adjudicados por 59.640 € (financiación concedida: 60.000 €)",
-   "enlace": "https://ingenio.es/dos-nuevos-vehiculos-100-electricos-se-incorporan-a-la-flota-municipal-del-ayuntamiento-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1900-vehiculos-electricos-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-11T12:41:52+00:00",
-   "titulo": "Finaliza la prealerta por fenómenos costeros en Gran Canaria a las 15:00 de hoy, viernes 11 de diciembre.",
-   "resumen": "Terminan las condiciones del mar que justificaron el aviso; sigue las indicaciones oficiales si cambia la situación. Afectaba al litoral este, sur y oeste de Gran Canaria (y a islas occidentales)",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-fenomenos-costeros-en-islas-occidentales-y-gran-canaria-2/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1245-fin-costeros.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-11T12:41:52+00:00",
-   "titulo": "Agüimes: la escritora de Arinaga Benita López presentó su poemario ‘Anclaje de Puente’ el jueves 10 de diciembre.",
-   "resumen": "Poemas sobre la tierra, el agua, la luz y la memoria del Sureste (enlace en el primer comentario). Encuentro literario en la Casa Museo Orlando Hernández",
-   "enlace": "https://aguimes.es/benita-lopez-presenta-en-aguimes-su-poemario-anclaje-de-puente/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1300-benita-lopez.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-11T12:41:52+00:00",
-   "titulo": "Agüimes: la estructura del Centro de Colectivos La Tablilla ya está ejecutada; tendrá 15 aulas.",
-   "resumen": "16 colectivos, sobre todo de Carnaval, visitaron las obras y trasladaron sus propuestas (enlace en el primer comentario). Ahora se trabaja en instalaciones interiores: redes eléctricas y de saneamiento, aislamientos y acabados",
-   "enlace": "https://aguimes.es/el-ayuntamiento-muestra-a-los-colectivos-el-avance-de-las-obras-del-centro-de-la-tablilla/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-11-1300-tablilla.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-10T21:41:42+00:00",
-   "titulo": "Ingenio: abre en La Montañeta el primer centro de Canarias para gestionar colonias felinas (jueves 10 dic).",
-   "resumen": "Solo para gatos de colonias de personas gestoras registradas en el Ayuntamiento; atención con cita previa. Atención veterinaria, quirófano para esterilizaciones (método CER) y coordinación de acogidas y adopciones",
-   "enlace": "https://ingenio.es/ingenio-pone-en-marcha-un-centro-pionero-en-canarias-para-la-gestion-integral-de-las-colonias-felinas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2145-gestion-colonias-felinas.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-10T21:41:42+00:00",
-   "titulo": "Ingenio recibe el Premio de Excelencia a la Transparencia Digital de Canarias con un 10 sobre 10.",
-   "resumen": "Evaluación de 2025; diplomas entregados el jueves 10 de diciembre en el Paraninfo de la ULPGC. El Ayuntamiento es una de las 149 entidades canarias con 10 puntos",
-   "enlace": "https://ingenio.es/el-ayuntamiento-de-ingenio-recibe-el-premio-de-excelencia-a-la-transparencia-digital-en-canarias-tras-alcanzar-la-maxima-puntuacion/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2146-premio-transparencia-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-10T21:41:42+00:00",
-   "titulo": "Ingenio: el Centro de Estancia Diurna abre su programa navideño, con actividades hasta el 5 de enero.",
-   "resumen": "Empezó el jueves 10 con una mañana de humor; el viernes 11, la Parranda Pal' Ingenio. Miércoles 16: coro del CEIP Claudio de la Torre",
-   "enlace": "https://ingenio.es/el-centro-de-estancia-diurna-de-ingenio-abre-su-programacion-navidena-con-una-manana-de-humor/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-10-2147-ced-ingenio-navidad.png",
    "urgente": false
   }
  ]
