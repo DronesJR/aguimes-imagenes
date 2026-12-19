@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-19T09:41:56+00:00",
+ "actualizado": "2026-12-19T16:41:51+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-19T16:41:51+00:00",
+   "titulo": "Prealerta por oleaje e inundaciones costeras en Gran Canaria desde las 06:00 del domingo 20 de diciembre.",
+   "resumen": "Evita paseos marítimos, accesos portuarios y zonas cercanas a la rompiente; sigue los consejos de autoprotección. Prealerta por fenómenos costeros (PEFMA) en Gran Canaria; la alerta es solo para Lanzarote, La Graciosa y Fuerteventura",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-alerta-por-fenomenos-costeros-en-lanzarote-la-graciosa-y-fuerteventura/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1645-prealerta-inundaciones-costeros.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-19T09:41:56+00:00",
    "titulo": "Ingenio: agenda del fin de semana, del viernes 18 al domingo 20 de diciembre.",
@@ -207,14 +215,6 @@
    "resumen": "Las obras ya decoran las paredes de la Ciudad Deportiva. Nueve artistas pintaron durante el fin de semana obras sobre el deporte y Canarias",
    "enlace": "https://aguimes.es/la-ciudad-deportiva-viste-sus-paredes-de-arte-urbano-en-la-final-de-la-liga-nacional-de-graffiti/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-13-1600-graffiti-ganador.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-12T12:41:33+00:00",
-   "titulo": "Agüimes rindió homenaje a Catalina Fernández Guanarteme, la última princesa indígena de Gran Canaria.",
-   "resumen": "Ofrenda floral en la plaza de San Antón y jornada sobre linajes canarios el viernes 11 (enlace en el primer comentario). Conferencia del catedrático emérito Manuel Lobo Cabrera en el Salón de Plenos",
-   "enlace": "https://aguimes.es/una-ofrenda-floral-y-una-jornada-homenajean-el-legado-de-catalina-fernandez-guanarteme/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-12-1300-catalina-guanarteme.png",
    "urgente": false
   }
  ]
