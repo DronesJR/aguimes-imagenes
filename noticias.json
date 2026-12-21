@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-21T06:41:29+00:00",
+ "actualizado": "2026-12-21T15:42:07+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-21T15:42:07+00:00",
+   "titulo": "Agüimes: 800 botellas de vino blanco semidulce Señorío de Agüimes, cosecha 2026.",
+   "resumen": "Estarán a la venta próximamente en el Museo de Historia y los centros de interpretación. Embotellado terminado este lunes 21 de diciembre; pendientes de etiquetado",
+   "enlace": "https://aguimes.es/la-bodega-municipal-embotella-800-unidades-de-una-nueva-cosecha-de-senorio-de-aguimes/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1600-bodega-senorio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-21T15:42:07+00:00",
+   "titulo": "Arinaga: las empresas de la Zona Industrial donan más de 600 kilos de alimentos a Cáritas.",
+   "resumen": "Campaña «El mejor regalo es tu solidaridad», de Ecoaga, Aenaga, Cáritas y el Ayuntamiento. Cerca de una decena de empresas participaron desde noviembre",
+   "enlace": "https://aguimes.es/la-zona-industrial-de-arinaga-reune-mas-de-600-kilos-de-alimentos-para-los-mas-desfavorecidos/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1600-alimentos-arinaga.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-21T06:41:29+00:00",
    "titulo": "Santa Lucía: miles de personas en la romería de Los Labradores, la última del año en Gran Canaria.",
@@ -191,30 +207,6 @@
    "resumen": "Tras el día grande del 13, las fiestas siguen hasta la Romería de Los Labradores del domingo 20. Viernes 18, 21:00: Baile de Taifas en el Teleclub (con vestimenta canaria) y serenata",
    "enlace": "https://www.santaluciagc.com/santa-lucia-celebra-el-dia-grande-de-sus-fiestas-con-la-procesion-la-ofrenda-y-el-hermanamiento-con-lulea/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-0700-fiestas-santa-lucia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-14T15:42:06+00:00",
-   "titulo": "Agüimes: Cuento de Navidad, convivencia de mayores y Chiquiplan en Las Rosas, del lunes 14 al viernes 18 de diciembre.",
-   "resumen": "Lunes 14, 18:30, Teatro Auditorio: 'Cuento de Navidad' (entrada gratuita, previa solicitud en la Escuela de Música, Danza y Teatro). Miércoles 16, 11:00: Convivencia de Navidad de Mayores; 17:00: Festival de Navidad de Gimnasia y Bailes Modernos en el Polideportivo del Cruce de Arinaga",
-   "enlace": "https://aguimes.es/musica-danza-y-actividades-infantiles-llenaran-de-espiritu-navideno-esta-semana-en-aguimes/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-agenda-navidad-aguimes.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-14T15:42:06+00:00",
-   "titulo": "Ingenio: 17 personas empiezan hoy, lunes 14 de diciembre, un plan de empleo de seis meses.",
-   "resumen": "Trabajarán en caminos rurales, limpieza del litoral y zonas verdes hasta el 13 de junio de 2027. Plan de Empleo para Unidades Familiares Sin Recursos Villa de Ingenio 2026",
-   "enlace": "https://ingenio.es/17-personas-se-incorporan-a-un-nuevo-plan-de-empleo-para-mejorar-caminos-rurales-litoral-y-zonas-verdes-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-plan-empleo-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-14T15:42:06+00:00",
-   "titulo": "Ingenio: 289 personas mayores celebraron el viernes 11 de diciembre su Almuerzo de Convivencia de Navidad.",
-   "resumen": "Fue en la Finca La Granja, de 13:00 a 18:00, organizado por la Concejalía de Mayores. Actuación musical de Yaracuy y sorteo de dos cestas navideñas",
-   "enlace": "https://ingenio.es/ingenio-reune-a-cerca-de-290-mayores-en-su-tradicional-almuerzo-de-convivencia-de-navidad/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-almuerzo-mayores-ingenio.png",
    "urgente": false
   }
  ]
