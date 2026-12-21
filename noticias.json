@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-21T15:42:07+00:00",
+ "actualizado": "2026-12-21T18:41:59+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-21T18:41:59+00:00",
+   "titulo": "Ingenio: la Joyería Relojería Suiza cumple 50 años de historia en El Ejido.",
+   "resumen": "Su responsable, Fefi Caballero, lo celebró el jueves 17 de diciembre con clientela, familiares y representantes del municipio. La alcaldesa, Vanesa Martín, y la concejala de Comercio, Almudena Hernández, reconocieron su trayectoria",
+   "enlace": "https://ingenio.es/joyeria-relojeria-suiza-celebra-medio-siglo-de-historia-cercania-y-dedicacion-en-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1900-joyeria-suiza.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-21T18:41:59+00:00",
+   "titulo": "Ingenio: la Plaza de la Candelaria se llenó de solidaridad en el acto navideño del domingo 20.",
+   "resumen": "Se recogieron juguetes para familias vulnerables dentro de la campaña «Ningún Menor Sin Ilusión». Encuentro de Murgas con cinco agrupaciones y Mercadillo del Coleccionista",
+   "enlace": "https://ingenio.es/ingenio-se-vuelca-con-la-solidaridad-en-una-jornada-navidena-para-que-ningun-menor-se-quede-sin-ilusion/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1900-acto-solidario-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-21T15:42:07+00:00",
    "titulo": "Agüimes: 800 botellas de vino blanco semidulce Señorío de Agüimes, cosecha 2026.",
