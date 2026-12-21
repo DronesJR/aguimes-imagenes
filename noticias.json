@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-19T16:41:51+00:00",
+ "actualizado": "2026-12-21T06:41:29+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-21T06:41:29+00:00",
+   "titulo": "Santa Lucía: miles de personas en la romería de Los Labradores, la última del año en Gran Canaria.",
+   "resumen": "Cierre de las fiestas patronales de Santa Lucía de Tirajana, el domingo 20 de diciembre. Catorce carretas y una veintena de parrandas pusieron música, comida y bebida",
+   "enlace": "https://www.santaluciagc.com/miles-de-personas-disfrutan-de-la-romeria-de-los-labradores-con-sabor-a-mejunje-y-la-musica-de-las-parrandas/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-0700-romeria-labradores.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-19T16:41:51+00:00",
    "titulo": "Prealerta por oleaje e inundaciones costeras en Gran Canaria desde las 06:00 del domingo 20 de diciembre.",
@@ -207,14 +215,6 @@
    "resumen": "Fue en la Finca La Granja, de 13:00 a 18:00, organizado por la Concejalía de Mayores. Actuación musical de Yaracuy y sorteo de dos cestas navideñas",
    "enlace": "https://ingenio.es/ingenio-reune-a-cerca-de-290-mayores-en-su-tradicional-almuerzo-de-convivencia-de-navidad/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-14-1600-almuerzo-mayores-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-13T15:41:25+00:00",
-   "titulo": "Cruce de Arinaga: Konestilo gana la Final de la Liga Nacional de Graffiti y deja un mural de 75 metros.",
-   "resumen": "Las obras ya decoran las paredes de la Ciudad Deportiva. Nueve artistas pintaron durante el fin de semana obras sobre el deporte y Canarias",
-   "enlace": "https://aguimes.es/la-ciudad-deportiva-viste-sus-paredes-de-arte-urbano-en-la-final-de-la-liga-nacional-de-graffiti/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-13-1600-graffiti-ganador.png",
    "urgente": false
   }
  ]
