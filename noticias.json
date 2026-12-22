@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-22T11:41:34+00:00",
+ "actualizado": "2026-12-22T12:41:26+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-22T12:41:26+00:00",
+   "titulo": "Cruce de Arinaga: Guateque Familiar el sábado 26 de diciembre desde las 19:00.",
+   "resumen": "Siete actuaciones en el Recinto Ferial y despedida anticipada del año a las 00:00. Actúan Dj Ulises Acosta, El Combo Dominicano, Los Salvapantallas, Los 600, Señor Natilla, Paco Sánchez Dj y Pedro Quintana (Remember 80/90)",
+   "enlace": "https://aguimes.es/el-guateque-familiar-protagoniza-la-programacion-navidena-de-esta-semana/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1300-guateque-familiar.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-22T11:41:34+00:00",
    "titulo": "Mar en Gran Canaria, martes 22 de diciembre: prealerta costera en el norte y fin de la de inundaciones.",
