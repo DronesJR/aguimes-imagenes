@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-21T18:41:59+00:00",
+ "actualizado": "2026-12-22T11:41:34+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-22T11:41:34+00:00",
+   "titulo": "Mar en Gran Canaria, martes 22 de diciembre: prealerta costera en el norte y fin de la de inundaciones.",
+   "resumen": "Si vas al litoral, evita zonas expuestas a la rompiente y sigue los consejos de autoprotección. Desde las 11:00 h: prealerta por fenómenos costeros (PEFMA) en el norte, noroeste y nordeste de Gran Canaria",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-actualiza-la-situacion-y-pasa-a-prealerta-por-fenomenos-costeros-en-el-archipielago-2/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1145-costeros-fin-peinca.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-21T18:41:59+00:00",
    "titulo": "Ingenio: la Joyería Relojería Suiza cumple 50 años de historia en El Ejido.",
@@ -207,22 +215,6 @@
    "resumen": "Entrega de llaves este martes 15 de diciembre; la asociación prepara talleres de formación e inclusión sociolaboral. Cesión temporal, gratuita y no exclusiva de parte de la primera planta, con vigencia inicial de un año",
    "enlace": "https://ingenio.es/la-asociacion-de-mujeres-gitanas-romi-camela-nakenar-contara-con-un-espacio-municipal-en-ingenio-para-impulsar-sus-proyectos-sociales-y-comunitarios/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-1600-espacio-romi-camela.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-15T06:42:36+00:00",
-   "titulo": "Santa Lucía de Tirajana mantiene hasta 2030 el certificado de Destino Turístico Starlight.",
-   "resumen": "El Ayuntamiento seguirá reduciendo la contaminación lumínica y organizando observaciones astronómicas. La Fundación Starlight renueva el certificado, concedido por primera vez en 2022 y revisado en 2024",
-   "enlace": "https://www.santaluciagc.com/santa-lucia-de-tirajana-renueva-el-certificado-de-municipio-destino-turistico-starlight-hasta-2030/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-0700-starlight-santa-lucia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-15T06:42:36+00:00",
-   "titulo": "Santa Lucía de Tirajana: baile de taifas el 18, jornada de identidad el 19 y romería el 20 de diciembre.",
-   "resumen": "Tras el día grande del 13, las fiestas siguen hasta la Romería de Los Labradores del domingo 20. Viernes 18, 21:00: Baile de Taifas en el Teleclub (con vestimenta canaria) y serenata",
-   "enlace": "https://www.santaluciagc.com/santa-lucia-celebra-el-dia-grande-de-sus-fiestas-con-la-procesion-la-ofrenda-y-el-hermanamiento-con-lulea/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-15-0700-fiestas-santa-lucia.png",
    "urgente": false
   }
  ]
