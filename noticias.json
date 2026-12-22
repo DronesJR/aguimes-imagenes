@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-22T12:41:26+00:00",
+ "actualizado": "2026-12-22T15:41:46+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-22T15:41:46+00:00",
+   "titulo": "Santa Lucía: el Tren de la Navidad hace sus últimos viajes hoy martes 22 y mañana miércoles 23 a las 17:00.",
+   "resumen": "Entrada gratuita. Hoy sale del Cruce de Sardina; mañana, de la Plaza de Los Algodoneros. Martes 22: sale del Cruce de Sardina, para en el CEIP El Canario y sigue por Los Llanos y Balos",
+   "enlace": "https://www.santaluciagc.com/el-tren-de-la-navidad-de-santa-lucia-realiza-sus-ultimos-recorridos-este-martes-y-miercoles/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1600-tren-navidad-santa-lucia.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-22T12:41:26+00:00",
    "titulo": "Cruce de Arinaga: Guateque Familiar el sábado 26 de diciembre desde las 19:00.",
