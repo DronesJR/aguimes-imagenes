@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-23T15:42:24+00:00",
+ "actualizado": "2026-12-23T18:41:31+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-23T18:41:31+00:00",
+   "titulo": "Santa Lucía compra por 106.500 € los molinos de aceite y gofio de El Valle, BIC desde 2007.",
+   "resumen": "El Ayuntamiento ya es dueño de todos los Bienes de Interés Cultural del municipio. Compra a la familia González Oramas: finca de 150 m², patio, espacios libres y útiles de los molinos",
+   "enlace": "https://www.santaluciagc.com/el-ayuntamiento-compra-el-molino-de-aceite-y-el-molino-de-gofio-de-el-valle-para-garantizar-su-conservacion/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-23-1900-molinos-el-valle.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-23T15:42:24+00:00",
    "titulo": "Cruce de Arinaga: Unai Rodríguez, de 8 años, campeón de Canarias de motocross MX 50.",
