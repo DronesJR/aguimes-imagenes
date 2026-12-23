@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-23T11:41:56+00:00",
+ "actualizado": "2026-12-23T12:42:19+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-23T12:42:19+00:00",
+   "titulo": "Canarias, jueves 24 de diciembre: prealerta por calima en todas las islas desde las 13:00 h.",
+   "resumen": "Si tienes problemas respiratorios, evita el esfuerzo al aire libre y sigue los consejos de autoprotección. Declarada hoy miércoles 23 por la DG de Emergencias (PEFMA); vigente desde las 13:00 h del jueves 24",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-prealerta-por-calima-en-el-archipielago-7/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-23-1250-prealerta-calima.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-23T11:41:56+00:00",
    "titulo": "Gran Canaria, miércoles 23 de diciembre: finaliza la prealerta por fenómenos costeros desde las 12:00 h.",
@@ -191,14 +199,6 @@
    "resumen": "Se dividirá en episodios para difundirlo en redes sociales. Dirigido por Jonay Guerra, casi una hora de duración",
    "enlace": "https://ingenio.es/canton-del-oriente-a-orillas-del-guayadeque-rescata-el-legado-de-las-antiguas-poblaciones-canarias-a-traves-de-los-solsticios/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1600-documental-guayadeque.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-16T12:42:12+00:00",
-   "titulo": "Agüimes: Los Gofiones dan su Concierto de Navidad el sábado 19 de diciembre; quedaban 37 entradas.",
-   "resumen": "Últimas entradas, a 10 €, en tureservaonline.es (pases a las 18:00 y a las 21:00). Teatro Auditorio de Agüimes; 13.ª edición ininterrumpida desde 2013",
-   "enlace": "https://aguimes.es/los-gofiones-ofrecen-su-esperado-concierto-de-navidad-este-sabado-en-el-teatro-auditorio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1300-gofiones-concierto-navidad.png",
    "urgente": false
   }
  ]
