@@ -1,6 +1,36 @@
 # Para publicar en Facebook
 
-Actualizado: 23-12-2026 12:55 (Canarias)
+Actualizado: 24-12-2026 13:50 (Canarias)
+
+## URGENTE: publicar ya — Prealerta por viento en Canarias desde las 03:00 del viernes 25
+
+Imágenes, en este orden:
+
+![1](https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-24-1345-prealerta-viento.png)
+https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-24-1345-prealerta-viento.png
+
+Texto de la publicación:
+
+```
+Canarias, viernes 25 de diciembre: prealerta por viento en todas las islas desde las 03:00 h.
+👉 Asegura toldos, mobiliario y adornos navideños en exteriores y extrema la precaución en actividades al aire libre.
+
+• Declarada hoy jueves 24 por la DG de Emergencias (PEFMA): alerta en El Hierro y prealerta en el resto del archipiélago
+• Viento de componente este y sureste, más intenso en la mañana y primeras horas de la tarde del viernes; rachas de 70-90 km/h
+• En Gran Canaria, con menor probabilidad, rachas fuertes en cumbres y laderas del oeste
+• Puede causar caída de ramas y árboles y desplazar mobiliario urbano y estructuras temporales
+• El sábado 26 podrían persistir aceleraciones locales; se sigue la evolución
+• Ante cualquier emergencia, llama al 112
+
+Fuente: Gobierno de Canarias, DG Emergencias (24/12/2026) · Enlace en el primer comentario 👇
+#Agüimes
+```
+
+Primer comentario:
+
+```
+🔗 Más información: https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-alerta-por-viento-en-el-hierro/
+```
 
 ## URGENTE: publicar ya — Prealerta por calima en Canarias desde las 13:00 del jueves 24
 

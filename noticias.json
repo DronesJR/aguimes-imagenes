@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-23T18:41:31+00:00",
+ "actualizado": "2026-12-24T13:41:30+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-24T13:41:30+00:00",
+   "titulo": "Canarias, viernes 25 de diciembre: prealerta por viento en todas las islas desde las 03:00 h.",
+   "resumen": "Asegura toldos, mobiliario y adornos navideños en exteriores y extrema la precaución en actividades al aire libre. Declarada hoy jueves 24 por la DG de Emergencias (PEFMA): alerta en El Hierro y prealerta en el resto del archipiélago",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-alerta-por-viento-en-el-hierro/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-24-1345-prealerta-viento.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-23T18:41:31+00:00",
    "titulo": "Santa Lucía compra por 106.500 € los molinos de aceite y gofio de El Valle, BIC desde 2007.",
@@ -183,14 +191,6 @@
    "resumen": "Para asistir hay que inscribirse a través del Punto J. Último programa de la temporada, en el Molino Pérez Gil, con música en directo",
    "enlace": "https://www.santaluciagc.com/el-podcast-jilorio-cultural-cierra-la-temporada-este-sabado-con-musica-y-hablando-de-identidad-en-el-molino-perez-gil/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1600-jilorio-cultural.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-16T18:42:06+00:00",
-   "titulo": "Agüimes: cerca de 200 mayores celebraron su almuerzo de Navidad en el Cruce de Arinaga.",
-   "resumen": "Fue este miércoles 16 de diciembre en el Recinto Ferial, con música, juegos y sorteo de regalos. Organizó el Ayuntamiento con la Asociación de Mayores Arigánez",
-   "enlace": "https://aguimes.es/cerca-de-200-mayores-celebran-su-tradicional-almuerzo-de-navidad-en-el-recinto-ferial/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-16-1900-almuerzo-mayores-aguimes.png",
    "urgente": false
   }
  ]
