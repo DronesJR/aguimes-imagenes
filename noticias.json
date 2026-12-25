@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-24T13:41:30+00:00",
+ "actualizado": "2026-12-25T17:41:31+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-25T17:41:31+00:00",
+   "titulo": "Gran Canaria, 25 de diciembre: prealerta por posible contaminación marina en la playa de El Pajar.",
+   "resumen": "Evita la zona de la playa de El Pajar (San Bartolomé de Tirajana), cerrada por la Policía Local, y sigue las indicaciones de las autoridades. Declarada hoy viernes 25 por la DG de Emergencias (PLATECA) desde las 16:30 h",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-activa-el-plateca-en-prealerta-por-un-episodio-de-contaminacion-marina-en-gran-canaria-2/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-25-1741-prealerta-contaminacion-marina.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-24T13:41:30+00:00",
    "titulo": "Canarias, viernes 25 de diciembre: prealerta por viento en todas las islas desde las 03:00 h.",
@@ -151,46 +159,6 @@
    "resumen": "Patrullas de mañana y tarde, adaptadas al horario de los comercios. Dispositivo especial de seguridad, tráfico y atención a la ciudadanía, con la unidad canina",
    "enlace": "https://ingenio.es/la-policia-local-de-ingenio-refuerza-la-vigilancia-en-las-zonas-comerciales-abiertas-durante-la-campana-navidena/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-policia-ingenio-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-17T18:42:04+00:00",
-   "titulo": "Ingenio: bares y locales de ocio podrán cerrar a las 5:00 el 25 de diciembre y a las 6:00 el 1 de enero.",
-   "resumen": "Después de la hora de cierre, el desalojo no podrá pasar de 30 minutos. Afecta a restauración, ocio y espectáculos públicos con licencia, comunicación previa o declaración responsable",
-   "enlace": "https://ingenio.es/establecimientos-de-restauracion-y-ocio-podran-ampliar-su-horario-en-nochebuena-y-nochevieja-2/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-horarios-navidad-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-17T18:42:04+00:00",
-   "titulo": "Lomo Algodones (Ingenio): renovada la zona infantil del Parque María Tomasa, con nuevos juegos y pavimento.",
-   "resumen": "Ya empiezan las obras en los parques de La Capellanía y La Jurada. Nuevos elementos de juego, pavimento amortiguante y césped artificial de colores; el área se ha ampliado",
-   "enlace": "https://ingenio.es/renovado-el-espacio-infantil-en-el-parque-maria-tomasa-de-lomo-algodones/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-parque-maria-tomasa-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-17T18:42:04+00:00",
-   "titulo": "El Carrizal: la biblioteca programa cuentos, lecturas navideñas y cine hasta el 23 de diciembre.",
-   "resumen": "Lugar: Biblioteca Municipal Agustín Ramírez Alemán, El Carrizal (Ingenio). Hoy jueves 17, 17:30: narración oral familiar con Celia Sánchez",
-   "enlace": "https://ingenio.es/cuentos-lecturas-navidenas-y-cine-documental-en-la-biblioteca-municipal-agustin-ramirez-aleman/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1900-biblioteca-carrizal-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-17T15:41:58+00:00",
-   "titulo": "Santa Lucía de Tirajana: el pleno aprueba un diagnóstico de accesibilidad (jueves 17 de diciembre).",
-   "resumen": "Se estudiarán las barreras arquitectónicas del municipio y se informará al pleno y a las asociaciones de discapacidad. Tres mociones aprobadas por unanimidad: accesibilidad universal, patrimonio gráfico y recuperar una oficina bancaria presencial en Santa Lucía casco",
-   "enlace": "https://www.santaluciagc.com/el-pleno-aprueba-la-elaboracion-de-un-diagnostico-de-accesibilidad-para-la-eliminacion-de-las-barreras-arquitectonicas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1600-pleno-santa-lucia.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-17T15:41:58+00:00",
-   "titulo": "Vecindario: el podcast Jilorio Cultural se graba con público el sábado 19 de diciembre, 11:00.",
-   "resumen": "Para asistir hay que inscribirse a través del Punto J. Último programa de la temporada, en el Molino Pérez Gil, con música en directo",
-   "enlace": "https://www.santaluciagc.com/el-podcast-jilorio-cultural-cierra-la-temporada-este-sabado-con-musica-y-hablando-de-identidad-en-el-molino-perez-gil/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-17-1600-jilorio-cultural.png",
    "urgente": false
   }
  ]
