@@ -1,6 +1,35 @@
 # Para publicar en Facebook
 
-Actualizado: 24-12-2026 13:50 (Canarias)
+Actualizado: 25-12-2026 17:42 (Canarias)
+
+## URGENTE: publicar ya — Prealerta por contaminación marina en la playa de El Pajar (25-12, 16:30 h)
+
+Imágenes, en este orden:
+
+![1](https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-25-1741-prealerta-contaminacion-marina.png)
+https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-25-1741-prealerta-contaminacion-marina.png
+
+Texto de la publicación:
+
+```
+Gran Canaria, 25 de diciembre: prealerta por posible contaminación marina en la playa de El Pajar.
+👉 Evita la zona de la playa de El Pajar (San Bartolomé de Tirajana), cerrada por la Policía Local, y sigue las indicaciones de las autoridades.
+
+• Declarada hoy viernes 25 por la DG de Emergencias (PLATECA) desde las 16:30 h
+• Una embarcación varada cerca de la playa de El Pajar, según aviso al 1-1-2
+• Plan Marítimo Nacional activado en fase de alerta a las 14:30 h por un posible derrame de combustible de pequeña magnitud
+• El aviso afecta al municipio de San Bartolomé de Tirajana
+• Ante cualquier emergencia, llama al 112
+
+Fuente: Gobierno de Canarias, DG Emergencias (25/12/2026) · Enlace en el primer comentario 👇
+#Agüimes
+```
+
+Primer comentario:
+
+```
+🔗 Más información: https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-activa-el-plateca-en-prealerta-por-un-episodio-de-contaminacion-marina-en-gran-canaria-2/
+```
 
 ## URGENTE: publicar ya — Prealerta por viento en Canarias desde las 03:00 del viernes 25
 
