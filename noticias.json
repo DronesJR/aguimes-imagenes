@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-25T17:41:31+00:00",
+ "actualizado": "2026-12-27T12:42:10+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-27T12:42:10+00:00",
+   "titulo": "Gran Canaria, domingo 27 de diciembre: finaliza la prealerta por viento desde las 12:00 h.",
+   "resumen": "Ya no hay prealerta por viento; con rachas locales conviene seguir con prudencia al aire libre. Desde las 12:00 h de hoy: fin de la prealerta por viento en Canarias (PEFMA)",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-viento-en-el-archipielago-2/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-27-1250-fin-prealerta-viento.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-25T17:41:31+00:00",
    "titulo": "Gran Canaria, 25 de diciembre: prealerta por posible contaminación marina en la playa de El Pajar.",
@@ -119,46 +127,6 @@
    "resumen": "Cierre de las fiestas patronales de Santa Lucía de Tirajana, el domingo 20 de diciembre. Catorce carretas y una veintena de parrandas pusieron música, comida y bebida",
    "enlace": "https://www.santaluciagc.com/miles-de-personas-disfrutan-de-la-romeria-de-los-labradores-con-sabor-a-mejunje-y-la-musica-de-las-parrandas/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-0700-romeria-labradores.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-19T16:41:51+00:00",
-   "titulo": "Prealerta por oleaje e inundaciones costeras en Gran Canaria desde las 06:00 del domingo 20 de diciembre.",
-   "resumen": "Evita paseos marítimos, accesos portuarios y zonas cercanas a la rompiente; sigue los consejos de autoprotección. Prealerta por fenómenos costeros (PEFMA) en Gran Canaria; la alerta es solo para Lanzarote, La Graciosa y Fuerteventura",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-alerta-por-fenomenos-costeros-en-lanzarote-la-graciosa-y-fuerteventura/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1645-prealerta-inundaciones-costeros.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-19T09:41:56+00:00",
-   "titulo": "Ingenio: agenda del fin de semana, del viernes 18 al domingo 20 de diciembre.",
-   "resumen": "Sábado: Blancanieves (18:00, gratis) y Ignatius Farray (20:30); domingo: evento solidario en la Plaza de La Candelaria. Sábado 19, 18:00: teatro infantil «Blancanieves, más allá del espejo» en la carpa de la Plaza de la Candelaria (entrada gratuita; talleres desde las 17:00)",
-   "enlace": "https://ingenio.es/agenda-de-actividades-de-la-villa-de-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-agenda-ingenio-finde.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-19T09:41:56+00:00",
-   "titulo": "Ingenio: cuentacuentos y talleres infantiles de Reyes Magos, de 17:00 a 20:00, desde este sábado 19.",
-   "resumen": "Parque Néstor Álamo, sábados y domingos: 19-20 y 26-27 de dic y 2-3 de ene. «La verdadera historia de los Reyes Magos»: cuentacuentos con los pajes de Sus Majestades y un cuarto rey mago",
-   "enlace": "https://ingenio.es/la-magia-navidena-se-refuerza-en-el-parque-nestor-alamo-con-cuentos-y-talleres-infantiles/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-talleres-reyes-nestor-alamo.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-19T09:41:56+00:00",
-   "titulo": "Vecindario: el Teatro Víctor Jara presenta 33 espectáculos de febrero a julio de 2027.",
-   "resumen": "Las entradas ya están a la venta en el Ateneo Municipal, en tureservaonline.es y en taquilla; en las próximas semanas se irán abriendo más. Abre «Franca» el viernes 5 de febrero; Antonia San Juan, «Saber y perder», sábado 3 de abril",
-   "enlace": "https://www.santaluciagc.com/antonia-san-juan-maria-galiana-ignatius-kike-perez-dyango-marwan-y-macaco-en-la-programacion-del-victor-jara/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-victor-jara-programacion.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-19T09:41:56+00:00",
-   "titulo": "Ingenio: la Policía Local refuerza la vigilancia en Carlos V y El Ejido hasta el 5 de enero.",
-   "resumen": "Patrullas de mañana y tarde, adaptadas al horario de los comercios. Dispositivo especial de seguridad, tráfico y atención a la ciudadanía, con la unidad canina",
-   "enlace": "https://ingenio.es/la-policia-local-de-ingenio-refuerza-la-vigilancia-en-las-zonas-comerciales-abiertas-durante-la-campana-navidena/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-19-1000-policia-ingenio-navidad.png",
    "urgente": false
   }
  ]
