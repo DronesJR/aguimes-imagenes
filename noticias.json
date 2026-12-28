@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-27T12:42:10+00:00",
+ "actualizado": "2026-12-28T08:42:24+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-28T08:42:24+00:00",
+   "titulo": "Gran Canaria, lunes 28 de diciembre: finaliza la prealerta por calima desde las 10:00 h.",
+   "resumen": "Ha mejorado la calidad del aire y no se prevén nuevas entradas de polvo en suspensión a corto plazo. Desde las 10:00 h de hoy: fin de la prealerta por calima en todo el archipiélago (PEFMA)",
+   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-situacion-de-prealerta-por-calima-en-el-archipielago-5/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-0850-fin-prealerta-calima.png",
+   "urgente": true
+  },
   {
    "fecha": "2026-12-27T12:42:10+00:00",
    "titulo": "Gran Canaria, domingo 27 de diciembre: finaliza la prealerta por viento desde las 12:00 h.",
@@ -119,14 +127,6 @@
    "resumen": "Campaña «El mejor regalo es tu solidaridad», de Ecoaga, Aenaga, Cáritas y el Ayuntamiento. Cerca de una decena de empresas participaron desde noviembre",
    "enlace": "https://aguimes.es/la-zona-industrial-de-arinaga-reune-mas-de-600-kilos-de-alimentos-para-los-mas-desfavorecidos/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1600-alimentos-arinaga.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-21T06:41:29+00:00",
-   "titulo": "Santa Lucía: miles de personas en la romería de Los Labradores, la última del año en Gran Canaria.",
-   "resumen": "Cierre de las fiestas patronales de Santa Lucía de Tirajana, el domingo 20 de diciembre. Catorce carretas y una veintena de parrandas pusieron música, comida y bebida",
-   "enlace": "https://www.santaluciagc.com/miles-de-personas-disfrutan-de-la-romeria-de-los-labradores-con-sabor-a-mejunje-y-la-musica-de-las-parrandas/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-0700-romeria-labradores.png",
    "urgente": false
   }
  ]
