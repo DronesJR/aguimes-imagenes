@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-28T08:42:24+00:00",
+ "actualizado": "2026-12-28T15:41:40+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-28T15:41:40+00:00",
+   "titulo": "Cruce de Arinaga: abre la primera carnicería de Canarias para perros y gatos (BARF Supreme).",
+   "resumen": "El alcalde la visitó el lunes 28 de diciembre para apoyar esta iniciativa local. Unas 17 recetas con pollo, gallina, conejo y ternera, y snacks naturales propios",
+   "enlace": "https://aguimes.es/la-primera-carniceria-para-mascotas-de-canarias-abre-en-el-cruce-de-arinaga/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-1600-barf-supreme.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-28T15:41:40+00:00",
+   "titulo": "Agüimes: pleno ordinario hoy, lunes 28 de diciembre, a las 20:00 (último del año).",
+   "resumen": "Se retransmite en directo en aguimes.es, en las redes del Ayuntamiento y en Radio Agüimes 104.5 FM. Aprobación definitiva de la ordenanza de uso y disfrute de las playas, tras resolver alegaciones",
+   "enlace": "https://aguimes.es/directo-presupuestos-2027/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-1600-pleno-ultimo-ano.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-28T08:42:24+00:00",
    "titulo": "Gran Canaria, lunes 28 de diciembre: finaliza la prealerta por calima desde las 10:00 h.",
