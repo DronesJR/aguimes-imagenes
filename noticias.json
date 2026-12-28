@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-28T15:41:40+00:00",
+ "actualizado": "2026-12-28T18:42:11+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-28T18:42:11+00:00",
+   "titulo": "El Burrero Sur: roban cerca de 3 m de tarima del paseo marítimo; Ingenio ya la repara.",
+   "resumen": "Si ves actos vandálicos, el Ayuntamiento pide denunciarlos a las autoridades. Daños descubiertos la mañana del lunes 28 de diciembre, en el tramo final del paseo",
+   "enlace": "https://ingenio.es/un-acto-vandalico-deja-importantes-danos-en-el-paseo-maritimo-de-el-burrero-sur/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-1900-burrero-vandalismo.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-28T18:42:11+00:00",
+   "titulo": "Ingenio: XXII Fiesta de Fin de Año, jueves 31 desde las 23:45 en la Plaza de la Candelaria.",
+   "resumen": "Entrada libre; habrá guaguas especiales entre El Carrizal e Ingenio toda la noche. Carpa de la Plaza de la Candelaria desde las 23:45: DJ Valdi, DJ Toni Bob y DJ Sammyto",
+   "enlace": "https://ingenio.es/la-xxii-fiesta-de-fin-de-ano-vuelve-a-ingenio-para-dar-la-bienvenida-a-2027/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-1900-fiesta-fin-ano-ingenio.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-28T18:42:11+00:00",
+   "titulo": "Ingenio: 12 cámaras y control de acceso en la Plaza de la Candelaria para la Fiesta de Fin de Año.",
+   "resumen": "La instalación comenzó la mañana del lunes 28 de diciembre. El recinto permanecerá acotado, con control de acceso, como en las dos últimas ediciones",
+   "enlace": "https://ingenio.es/doce-camaras-reforzaran-la-seguridad-de-la-xxii-fiesta-de-fin-de-ano-de-ingenio/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-1900-camaras-fin-ano-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-28T15:41:40+00:00",
    "titulo": "Cruce de Arinaga: abre la primera carnicería de Canarias para perros y gatos (BARF Supreme).",
@@ -112,38 +136,6 @@
    "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-actualiza-la-situacion-y-pasa-a-prealerta-por-fenomenos-costeros-en-el-archipielago-2/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1145-costeros-fin-peinca.png",
    "urgente": true
-  },
-  {
-   "fecha": "2026-12-21T18:41:59+00:00",
-   "titulo": "Ingenio: la Joyería Relojería Suiza cumple 50 años de historia en El Ejido.",
-   "resumen": "Su responsable, Fefi Caballero, lo celebró el jueves 17 de diciembre con clientela, familiares y representantes del municipio. La alcaldesa, Vanesa Martín, y la concejala de Comercio, Almudena Hernández, reconocieron su trayectoria",
-   "enlace": "https://ingenio.es/joyeria-relojeria-suiza-celebra-medio-siglo-de-historia-cercania-y-dedicacion-en-ingenio/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1900-joyeria-suiza.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-21T18:41:59+00:00",
-   "titulo": "Ingenio: la Plaza de la Candelaria se llenó de solidaridad en el acto navideño del domingo 20.",
-   "resumen": "Se recogieron juguetes para familias vulnerables dentro de la campaña «Ningún Menor Sin Ilusión». Encuentro de Murgas con cinco agrupaciones y Mercadillo del Coleccionista",
-   "enlace": "https://ingenio.es/ingenio-se-vuelca-con-la-solidaridad-en-una-jornada-navidena-para-que-ningun-menor-se-quede-sin-ilusion/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1900-acto-solidario-ingenio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-21T15:42:07+00:00",
-   "titulo": "Agüimes: 800 botellas de vino blanco semidulce Señorío de Agüimes, cosecha 2026.",
-   "resumen": "Estarán a la venta próximamente en el Museo de Historia y los centros de interpretación. Embotellado terminado este lunes 21 de diciembre; pendientes de etiquetado",
-   "enlace": "https://aguimes.es/la-bodega-municipal-embotella-800-unidades-de-una-nueva-cosecha-de-senorio-de-aguimes/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1600-bodega-senorio.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-21T15:42:07+00:00",
-   "titulo": "Arinaga: las empresas de la Zona Industrial donan más de 600 kilos de alimentos a Cáritas.",
-   "resumen": "Campaña «El mejor regalo es tu solidaridad», de Ecoaga, Aenaga, Cáritas y el Ayuntamiento. Cerca de una decena de empresas participaron desde noviembre",
-   "enlace": "https://aguimes.es/la-zona-industrial-de-arinaga-reune-mas-de-600-kilos-de-alimentos-para-los-mas-desfavorecidos/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-21-1600-alimentos-arinaga.png",
-   "urgente": false
   }
  ]
 }
