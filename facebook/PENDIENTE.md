@@ -1,6 +1,34 @@
 # Para publicar en Facebook
 
-Actualizado: 27-12-2026 12:50 (Canarias)
+Actualizado: 28-12-2026 08:50 (Canarias)
+
+## URGENTE: publicar ya — Finaliza la prealerta por calima en Canarias (28-12, 10:00 h)
+
+Imágenes, en este orden:
+
+![1](https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-0850-fin-prealerta-calima.png)
+https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-28-0850-fin-prealerta-calima.png
+
+Texto de la publicación:
+
+```
+Gran Canaria, lunes 28 de diciembre: finaliza la prealerta por calima desde las 10:00 h.
+👉 Ha mejorado la calidad del aire y no se prevén nuevas entradas de polvo en suspensión a corto plazo.
+
+• Desde las 10:00 h de hoy: fin de la prealerta por calima en todo el archipiélago (PEFMA)
+• Decisión de la Dirección General de Emergencias, con datos de AEMET y otras fuentes
+• Sigue vigente la prealerta PLATECA por contaminación marina en El Pajar (desde el 25-12)
+• Ante cualquier emergencia, llama al 112
+
+Fuente: Gobierno de Canarias, DG Emergencias (28/12/2026) · Enlace en el primer comentario 👇
+#Agüimes
+```
+
+Primer comentario:
+
+```
+🔗 Más información: https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-situacion-de-prealerta-por-calima-en-el-archipielago-5/
+```
 
 ## URGENTE: publicar ya — Finaliza la prealerta por viento en Canarias (27-12, 12:00 h)
 
