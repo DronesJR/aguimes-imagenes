@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-28T18:42:11+00:00",
+ "actualizado": "2026-12-29T12:41:55+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-29T12:41:55+00:00",
+   "titulo": "Agüimes: el Pleno aprueba la ordenanza de la playa de Vargas; honores el 19 de enero a las 20:00.",
+   "resumen": "El texto se publicará ahora en el BOP. Ordenanza de playas (Vargas) aprobada definitivamente; dos alegaciones desestimadas",
+   "enlace": "https://aguimes.es/el-pleno-aprueba-definitivamente-la-ordenanza-reguladora-de-la-playa-de-vargas/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-29-1250-pleno-resultado.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-28T18:42:11+00:00",
    "titulo": "El Burrero Sur: retiran cerca de 3 m de tarima del paseo marítimo; Ingenio ya la repara.",
@@ -120,22 +128,6 @@
    "enlace": "https://www.santaluciagc.com/el-tren-de-la-navidad-de-santa-lucia-realiza-sus-ultimos-recorridos-este-martes-y-miercoles/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1600-tren-navidad-santa-lucia.png",
    "urgente": false
-  },
-  {
-   "fecha": "2026-12-22T12:41:26+00:00",
-   "titulo": "Cruce de Arinaga: Guateque Familiar el sábado 26 de diciembre desde las 19:00.",
-   "resumen": "Siete actuaciones en el Recinto Ferial y despedida anticipada del año a las 00:00. Actúan Dj Ulises Acosta, El Combo Dominicano, Los Salvapantallas, Los 600, Señor Natilla, Paco Sánchez Dj y Pedro Quintana (Remember 80/90)",
-   "enlace": "https://aguimes.es/el-guateque-familiar-protagoniza-la-programacion-navidena-de-esta-semana/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1300-guateque-familiar.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-22T11:41:34+00:00",
-   "titulo": "Mar en Gran Canaria, martes 22 de diciembre: prealerta costera en el norte y fin de la de inundaciones.",
-   "resumen": "Si vas al litoral, evita zonas expuestas a la rompiente y sigue los consejos de autoprotección. Desde las 11:00 h: prealerta por fenómenos costeros (PEFMA) en el norte, noroeste y nordeste de Gran Canaria",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-actualiza-la-situacion-y-pasa-a-prealerta-por-fenomenos-costeros-en-el-archipielago-2/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1145-costeros-fin-peinca.png",
-   "urgente": true
   }
  ]
 }
