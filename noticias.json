@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-29T12:41:55+00:00",
+ "actualizado": "2026-12-29T15:41:37+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-29T15:41:37+00:00",
+   "titulo": "Ingenio: el cementerio municipal ya cuenta con 120 nuevos nichos, obra financiada por el Cabildo.",
+   "resumen": "Las obras ya están recepcionadas. Obra financiada por el Cabildo con el Plan de Cooperación (PCA), adjudicada por 99.085,14 €",
+   "enlace": "https://ingenio.es/el-cementerio-de-ingenio-incorpora-120-nuevos-nichos-para-atender-las-necesidades-de-capacidad-del-recinto/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-29-1600-nichos-ingenio.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-29T12:41:55+00:00",
    "titulo": "Agüimes: el Pleno aprueba la ordenanza de la playa de Vargas; honores el 19 de enero a las 20:00.",
