@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-29T15:41:37+00:00",
+ "actualizado": "2026-12-30T15:42:11+00:00",
  "noticias": [
+  {
+   "fecha": "2026-12-30T15:42:11+00:00",
+   "titulo": "Agüimes y Arinaga: cómo despedir 2026 el jueves 31 de diciembre, con música y plan para toda la familia.",
+   "resumen": "La Fiesta de Año Nuevo del Recinto Ferial (entrada 5 €) se vende en tureservaonline.es. 14:30: «Último Tardeo del Año» en la Caseta del Muelle de Arinaga, con Señor Natilla, Yet Garbey y Paco Sánchez DJ",
+   "enlace": "https://aguimes.es/aguimes-despide-2026-con-conciertos-y-actividades-para-toda-la-familia/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-30-1600-nochevieja-aguimes.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-30T15:42:11+00:00",
+   "titulo": "Agüimes: hoy miércoles 30, a las 21:00, abren las inscripciones de enero de «Pelete Joven 2027» (14-30 años).",
+   "resumen": "Hay que estar registrado antes en eventos.aguimes.es; las plazas se asignan por orden de solicitud, con prioridad a residentes. Dom 10 ene, 9:00-14:00: torneo de pádel en el Castillo de Agüimes",
+   "enlace": "https://aguimes.es/este-jueves-se-abren-las-inscripciones-para-participar-en-el-programa-pelete-joven-2027/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-30-1600-pelete-joven.png",
+   "urgente": false
+  },
+  {
+   "fecha": "2026-12-30T15:42:11+00:00",
+   "titulo": "El Carrizal: el Centro de Educación de Personas Adultas de La Hoya se reforma para ser accesible.",
+   "resumen": "Obra de 101.267,89 € financiada por el Cabildo de Gran Canaria. Nueva rampa anexa en el extremo sur del edificio, para garantizar la accesibilidad universal",
+   "enlace": "https://ingenio.es/el-centro-de-educacion-de-personas-adultas-de-la-hoya-mejora-en-accesibilidad/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-30-1600-cepa-hoya.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-29T15:41:37+00:00",
    "titulo": "Ingenio: el cementerio municipal ya cuenta con 120 nuevos nichos, obra financiada por el Cabildo.",
@@ -111,30 +135,6 @@
    "resumen": "Fiesta con DJ en la Plaza de la Candelaria la noche del 24 (00:00-4:00) y transporte gratuito a El Carrizal. Hoy mié 23: dinamización comercial en El Ejido (17:00-20:00) y última jornada de la Casa de la Navidad (18:00-22:00, gratis)",
    "enlace": "https://ingenio.es/la-villa-de-ingenio-se-adentra-en-los-dias-centrales-de-la-navidad-con-propuestas-para-todos-los-publicos/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-23-1600-agenda-ingenio-navidad.png",
-   "urgente": false
-  },
-  {
-   "fecha": "2026-12-23T12:42:19+00:00",
-   "titulo": "Canarias, jueves 24 de diciembre: prealerta por calima en todas las islas desde las 13:00 h.",
-   "resumen": "Si tienes problemas respiratorios, evita el esfuerzo al aire libre y sigue los consejos de autoprotección. Declarada hoy miércoles 23 por la DG de Emergencias (PEFMA); vigente desde las 13:00 h del jueves 24",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-prealerta-por-calima-en-el-archipielago-7/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-23-1250-prealerta-calima.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-23T11:41:56+00:00",
-   "titulo": "Gran Canaria, miércoles 23 de diciembre: finaliza la prealerta por fenómenos costeros desde las 12:00 h.",
-   "resumen": "Ya no hay prealerta, pero con mar de fondo conviene seguir con prudencia en el litoral. Desde las 12:00 h de hoy: fin de la prealerta por fenómenos costeros (PEFMA) en Canarias",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-situacion-de-prealerta-por-fenomenos-costeros-en-las-islas-2/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-23-1150-fin-prealerta-costeros.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-22T15:41:46+00:00",
-   "titulo": "Santa Lucía: el Tren de la Navidad hace sus últimos viajes hoy martes 22 y mañana miércoles 23 a las 17:00.",
-   "resumen": "Entrada gratuita. Hoy sale del Cruce de Sardina; mañana, de la Plaza de Los Algodoneros. Martes 22: sale del Cruce de Sardina, para en el CEIP El Canario y sigue por Los Llanos y Balos",
-   "enlace": "https://www.santaluciagc.com/el-tren-de-la-navidad-de-santa-lucia-realiza-sus-ultimos-recorridos-este-martes-y-miercoles/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-22-1600-tren-navidad-santa-lucia.png",
    "urgente": false
   }
  ]
