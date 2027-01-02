@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-31T12:41:25+00:00",
+ "actualizado": "2027-01-02T12:42:30+00:00",
  "noticias": [
+  {
+   "fecha": "2027-01-02T12:42:30+00:00",
+   "titulo": "Vecindario: Feria de Artesanía de Reyes hasta el lunes 5 de enero, de 10:00 a 21:00 h.",
+   "resumen": "Zona peatonal de la Avenida de Canarias, con 25 artesanos y artesanas. Inaugurada este sábado 2 de enero, con más participantes que en años anteriores",
+   "enlace": "https://www.santaluciagc.com/santa-lucia-de-tirajana-inaugura-su-feria-de-artesania-de-reyes-con-25-artesanos-y-artesanas-y-una-oferta-mas-amplia-y-diversa/",
+   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2027-01-02-1240-feria-artesania-reyes.png",
+   "urgente": false
+  },
   {
    "fecha": "2026-12-31T12:41:25+00:00",
    "titulo": "Gran Canaria, viernes 1 de enero: prealerta por fenómenos costeros desde las 03:00 h.",
@@ -103,22 +111,6 @@
    "resumen": "Ya no hay prealerta por viento; con rachas locales conviene seguir con prudencia al aire libre. Desde las 12:00 h de hoy: fin de la prealerta por viento en Canarias (PEFMA)",
    "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-viento-en-el-archipielago-2/",
    "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-27-1250-fin-prealerta-viento.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-25T17:41:31+00:00",
-   "titulo": "Gran Canaria, 25 de diciembre: prealerta por posible contaminación marina en la playa de El Pajar.",
-   "resumen": "Evita la zona de la playa de El Pajar (San Bartolomé de Tirajana), cerrada por la Policía Local, y sigue las indicaciones de las autoridades. Declarada hoy viernes 25 por la DG de Emergencias (PLATECA) desde las 16:30 h",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-activa-el-plateca-en-prealerta-por-un-episodio-de-contaminacion-marina-en-gran-canaria-2/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-25-1741-prealerta-contaminacion-marina.png",
-   "urgente": true
-  },
-  {
-   "fecha": "2026-12-24T13:41:30+00:00",
-   "titulo": "Canarias, viernes 25 de diciembre: prealerta por viento en todas las islas desde las 03:00 h.",
-   "resumen": "Asegura toldos, mobiliario y adornos navideños en exteriores y extrema la precaución en actividades al aire libre. Declarada hoy jueves 24 por la DG de Emergencias (PEFMA): alerta en El Hierro y prealerta en el resto del archipiélago",
-   "enlace": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-alerta-por-viento-en-el-hierro/",
-   "imagen": "https://raw.githubusercontent.com/DronesJR/aguimes-imagenes/main/img/2026-12-24-1345-prealerta-viento.png",
    "urgente": true
   }
  ]
